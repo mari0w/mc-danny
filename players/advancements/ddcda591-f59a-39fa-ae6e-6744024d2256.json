@@ -23,6 +23,7 @@
       "minecraft:desert": "2026-11-21 20:30:44 +0800",
       "minecraft:frozen_river": "2026-06-10 19:53:32 +0800",
       "minecraft:ocean": "2026-07-25 19:42:12 +0800",
+      "minecraft:jungle": "2026-12-05 17:16:41 +0800",
       "minecraft:sunflower_plains": "2025-10-24 21:34:45 +0800",
       "minecraft:snowy_beach": "2026-06-18 21:47:20 +0800",
       "minecraft:savanna": "2026-11-20 17:05:57 +0800",
@@ -1296,6 +1297,8 @@
       "minecraft:pillager": "2025-10-02 17:22:32 +0800",
       "minecraft:skeleton": "2026-02-09 21:28:20 +0800",
       "minecraft:zombified_piglin": "2026-05-16 21:13:52 +0800",
+      "minecraft:ghast": "2026-12-05 21:19:40 +0800",
+      "minecraft:ender_dragon": "2026-08-23 21:18:00 +0800",
       "minecraft:enderman": "2026-02-09 21:02:03 +0800",
       "minecraft:endermite": "2026-02-14 22:38:13 +0800",
       "minecraft:spider": "2025-11-07 22:54:13 +0800",
@@ -1303,8 +1306,7 @@
       "minecraft:creeper": "2026-05-10 15:13:57 +0800",
       "minecraft:drowned": "2026-06-06 17:52:58 +0800",
       "minecraft:wither": "2026-10-06 20:56:17 +0800",
-      "minecraft:zombie_villager": "2026-05-22 22:29:42 +0800",
-      "minecraft:ender_dragon": "2026-08-23 21:18:00 +0800"
+      "minecraft:zombie_villager": "2026-05-22 22:29:42 +0800"
     },
     "done": false
   },
@@ -4459,9 +4461,10 @@
       "minecraft:crimson_forest": "2026-06-26 22:41:44 +0800",
       "minecraft:nether_wastes": "2026-06-26 22:30:59 +0800",
       "minecraft:soul_sand_valley": "2026-06-26 22:37:30 +0800",
-      "minecraft:basalt_deltas": "2026-11-29 20:43:33 +0800"
+      "minecraft:basalt_deltas": "2026-11-29 20:43:33 +0800",
+      "minecraft:warped_forest": "2026-12-05 20:43:28 +0800"
     },
-    "done": false
+    "done": true
   },
   "minecraft:recipes/building_blocks/sea_lantern": {
     "criteria": {
@@ -6248,6 +6251,72 @@
   "minecraft:recipes/decorations/spruce_shelf": {
     "criteria": {
       "has_stripped_spruce_log": "2026-12-04 22:20:34 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-05 17:16:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_chest_from_honeycomb": {
+    "criteria": {
+      "has_copper_chest": "2026-12-05 17:46:49 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/copper_chest": {
+    "criteria": {
+      "has_copper_chest": "2026-12-05 17:46:49 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/golden_dandelion": {
+    "criteria": {
+      "has_dandelion": "2026-12-05 18:33:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_yellow_wool_slab": {
+    "criteria": {
+      "has_needed_dye": "2026-12-05 18:43:33 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_yellow_wool_stairs": {
+    "criteria": {
+      "has_needed_dye": "2026-12-05 18:43:33 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_yellow_cushion": {
+    "criteria": {
+      "has_needed_dye": "2026-12-05 18:43:33 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_hyphae": {
+    "criteria": {
+      "has_log": "2026-12-05 20:58:12 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_planks": {
+    "criteria": {
+      "has_logs": "2026-12-05 20:58:12 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/waystone": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 21:03:01 +0800"
+    },
+    "done": true
+  },
+  "minecraft:nether/return_to_sender": {
+    "criteria": {
+      "killed_ghast": "2026-12-05 21:19:40 +0800"
     },
     "done": true
   },
