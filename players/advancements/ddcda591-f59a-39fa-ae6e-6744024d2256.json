@@ -6320,5 +6320,11 @@
     },
     "done": true
   },
+  "nina_mc_mod:recipes/decorations/television": {
+    "criteria": {
+      "has_redstone": "2026-12-06 19:22:22 +0800"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
