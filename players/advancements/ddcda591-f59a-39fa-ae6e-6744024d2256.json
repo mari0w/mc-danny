@@ -6326,5 +6326,11 @@
     },
     "done": true
   },
+  "nina_mc_mod:recipes/decorations/wardrobe": {
+    "criteria": {
+      "has_planks": "2026-12-07 20:42:32 +0800"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }

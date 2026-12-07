@@ -3489,12 +3489,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/black_stained_glass_pane": {
-    "criteria": {
-      "has_glass": "2026-12-06 20:14:45 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/black_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_black_dye": "2026-12-06 20:14:13 +0800"
@@ -3534,6 +3528,12 @@
   "minecraft:recipes/tools/black_bundle": {
     "criteria": {
       "has_black_dye": "2026-12-06 20:14:13 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/black_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-12-06 20:14:45 +0800"
     },
     "done": true
   },
