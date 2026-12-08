@@ -1,0 +1,906 @@
+{
+  "layout": [
+    {
+      "position": [
+        5271,
+        64,
+        4915
+      ],
+      "before": "nina_mc_mod:street_tea_interior[color=cream,facing=south,lit=true,style=1]",
+      "after": "nina_mc_mod:shop_checkout_counter[color=cream,facing=south,lit=true,style=0]"
+    },
+    {
+      "position": [
+        5272,
+        64,
+        4918
+      ],
+      "before": "nina_mc_mod:street_shop_trim[color=cream,facing=south,lit=true,style=2]",
+      "after": "nina_mc_mod:shop_checkout_counter[color=cream,facing=north,lit=true,style=0]"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4918
+      ],
+      "before": "nina_mc_mod:street_tea_bar_seat[color=mist_blue,facing=east,lit=true,style=1]",
+      "after": "minecraft:air"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4916
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_interior[color=cream,facing=east,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4916
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_bar_seat[color=mist_blue,facing=west,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4917
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_interior[color=cream,facing=east,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4917
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_bar_seat[color=mist_blue,facing=west,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5269,
+        65,
+        4917
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_goods[color=original,facing=east,lit=true,style=0]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4915
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_fixtures[color=cream,facing=south,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4915
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_tea_fixtures[color=cream,facing=south,lit=true,style=2]"
+    },
+    {
+      "position": [
+        5271,
+        64,
+        4899
+      ],
+      "before": "nina_mc_mod:street_cafe_interior[color=walnut,facing=south,lit=true,style=1]",
+      "after": "minecraft:air"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4901
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_cafe_interior[color=walnut,facing=south,lit=true,style=1]"
+    },
+    {
+      "position": [
+        5268,
+        64,
+        4902
+      ],
+      "before": "nina_mc_mod:street_tea_bar_seat[color=sage,facing=east,lit=true,style=1]",
+      "after": "minecraft:air"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4900
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:dining_stool[color=original,facing=south,style=9]"
+    },
+    {
+      "position": [
+        5269,
+        64,
+        4902
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:dining_stool[color=original,facing=north,style=9]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4909
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:street_cafe_fixtures[color=cream,facing=east,lit=true,style=3]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4908
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:dining_stool[color=original,facing=south,style=9]"
+    },
+    {
+      "position": [
+        5270,
+        64,
+        4910
+      ],
+      "before": "nina_mc_mod:street_tea_bar_seat[color=blush,facing=east,lit=true,style=0]",
+      "after": "nina_mc_mod:dining_stool[color=original,facing=north,style=9]"
+    }
+  ],
+  "festive": [
+    {
+      "position": [
+        5275,
+        68,
+        4856
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4854
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4858
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4865
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4863
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4867
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4874
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4872
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4876
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4883
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4881
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4885
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        68,
+        4856
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=west,style=1]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4858
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4854
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        68,
+        4864
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=west,style=1]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4866
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4862
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        68,
+        4872
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=west,style=1]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4874
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4870
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        68,
+        4881
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=west,style=1]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4883
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5288,
+        67,
+        4879
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=west,style=0]"
+    },
+    {
+      "position": [
+        5307,
+        68,
+        4886
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=south,style=1]"
+    },
+    {
+      "position": [
+        5305,
+        67,
+        4886
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=south,style=0]"
+    },
+    {
+      "position": [
+        5309,
+        67,
+        4886
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=south,style=0]"
+    },
+    {
+      "position": [
+        5300,
+        68,
+        4894
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=north,style=1]"
+    },
+    {
+      "position": [
+        5302,
+        67,
+        4894
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5298,
+        67,
+        4894
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4893
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4895
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4901
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4899
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4903
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4909
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4907
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4911
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        68,
+        4917
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_wreath[color=original,facing=east,style=1]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4915
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5275,
+        67,
+        4919
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_spruce_garland[color=original,facing=east,style=0]"
+    },
+    {
+      "position": [
+        5269,
+        66,
+        4918
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_stocking[color=original,facing=east,style=3]"
+    },
+    {
+      "position": [
+        5268,
+        66,
+        4902
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_stocking[color=original,facing=east,style=3]"
+    },
+    {
+      "position": [
+        5269,
+        66,
+        4894
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_stocking[color=original,facing=east,style=3]"
+    },
+    {
+      "position": [
+        5269,
+        66,
+        4867
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_stocking[color=original,facing=east,style=3]"
+    },
+    {
+      "position": [
+        5280,
+        64,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=0,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        64,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=1,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        64,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=2,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        64,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=3,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        64,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=4,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        64,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=5,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        64,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=6,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        64,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=7,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        64,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=8,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        65,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=9,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        65,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=10,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        65,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=11,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        65,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=12,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        65,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=13,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        65,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=14,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        65,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=15,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        65,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=16,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        65,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=17,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        66,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=18,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        66,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=19,style=1]"
+    },
+    {
+      "position": [
+        5279,
+        66,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=20,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        66,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=21,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        66,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=22,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        66,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=23,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        66,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=24,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        66,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=25,style=1]"
+    },
+    {
+      "position": [
+        5281,
+        66,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=26,style=1]"
+    },
+    {
+      "position": [
+        5280,
+        67,
+        4890
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_tree[color=original,part=27,style=1]"
+    },
+    {
+      "position": [
+        5278,
+        64,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_gift_box[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5278,
+        64,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_gift_box[color=original,facing=north,style=5]"
+    },
+    {
+      "position": [
+        5282,
+        64,
+        4889
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_gift_box[color=original,facing=north,style=4]"
+    },
+    {
+      "position": [
+        5282,
+        64,
+        4891
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:christmas_gift_box[color=original,facing=north,style=2]"
+    },
+    {
+      "position": [
+        5278,
+        64,
+        4893
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:candy_cane_path_lamp[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5287,
+        64,
+        4893
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:candy_cane_path_lamp[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5279,
+        64,
+        4898
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:candy_cane_path_lamp[color=original,facing=north,style=0]"
+    },
+    {
+      "position": [
+        5287,
+        64,
+        4897
+      ],
+      "before": "minecraft:air",
+      "after": "nina_mc_mod:candy_cane_path_lamp[color=original,facing=north,style=0]"
+    }
+  ]
+}
