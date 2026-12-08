@@ -1,0 +1,16 @@
+summon nina_mc_mod:hospital_doctor 5410.5 64 4895.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor"}
+summon nina_mc_mod:hospital_doctor 5406.5 64 4880.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_teal"}
+summon nina_mc_mod:hospital_doctor 5421.5 64 4916.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_ivory"}
+summon nina_mc_mod:hospital_doctor 5414.5 70 4895.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_teal"}
+summon nina_mc_mod:hospital_doctor 5409.5 70 4912.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_ivory"}
+summon nina_mc_mod:hospital_doctor 5418.5 70 4882.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_navy"}
+summon nina_mc_mod:hospital_doctor 5412.5 76 4888.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor"}
+summon nina_mc_mod:hospital_doctor 5420.5 76 4919.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],PersistenceRequired:1b,NoAI:1b,hospital_doctor_style:"doctor_ivory"}
+summon nina_mc_mod:hospital_transport 5406.5 64 4885.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],design:"hospital_stretcher",style:0,color:"original"}
+summon nina_mc_mod:hospital_transport 5408.5 64 4886.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],design:"hospital_medical_cart",style:0,color:"original"}
+summon nina_mc_mod:hospital_transport 5406.5 64 4894.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],design:"hospital_wheelchair",style:1,color:"original"}
+summon nina_mc_mod:hospital_transport 5415.5 64 4897.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],design:"hospital_wheelchair",style:0,color:"original"}
+summon nina_mc_mod:hospital_transport 5408.5 70 4881.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],design:"hospital_overbed_table",style:0,color:"original"}
+summon nina_mc_mod:hospital_transport 5419.5 70 4883.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],design:"hospital_medical_cart",style:1,color:"original"}
+summon nina_mc_mod:hospital_transport 5409.5 70 4919.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[90.0f,0f],design:"hospital_overbed_table",style:0,color:"original"}
+summon nina_mc_mod:hospital_transport 5413.5 76 4890.5 {Tags:["nina_coast_hospital_20261208"],Rotation:[0.0f,0f],design:"hospital_wheelchair",style:1,color:"original"}

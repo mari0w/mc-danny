@@ -1,0 +1,2 @@
+execute in minecraft:overworld run function nina_hospital_interior:restore_ground
+function nina_hospital_interior:return_view
