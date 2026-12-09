@@ -79,7 +79,6 @@ execute if block 5292 66 4881 nina_mc_mod:street_shop_pendant[color=original,lit
 execute if block 5293 66 4880 nina_mc_mod:street_shop_track[color=original,lit=true,facing=west,style=0] run setblock 5293 66 4880 nina_mc_mod:street_cozy_pendant[style=0,facing=west,color=cream,lit=true] strict
 execute if block 5293 66 4882 minecraft:air run setblock 5293 66 4882 nina_mc_mod:shop_hanging_basket[style=1,facing=west,color=original,lit=true] strict
 execute if block 5293 64 4881 minecraft:air run setblock 5293 64 4881 nina_mc_mod:street_florist_fixtures[style=0,facing=west,color=original,lit=true] strict
-execute if block 5291 65 4879 minecraft:air run setblock 5291 65 4879 nina_mc_mod:street_florist_goods[style=1,facing=north,color=original,lit=true] strict
 execute if block 5290 64 4881 minecraft:air run setblock 5290 64 4881 nina_mc_mod:street_cozy_rug[style=1,facing=west,color=sage,lit=true] strict
 execute if block 5291 64 4881 minecraft:air run setblock 5291 64 4881 nina_mc_mod:street_cozy_rug[style=1,facing=west,color=sage,lit=true] strict
 execute if block 5292 64 4881 minecraft:air run setblock 5292 64 4881 nina_mc_mod:street_cozy_rug[style=1,facing=west,color=sage,lit=true] strict
