@@ -1,3 +1,4 @@
+execute if data storage danny_xiaobuwan_school:modern {done:1b} run return run function danny_xiaobuwan_school:modern/track/refresh
 scoreboard players set #result campus_modern 1
 scoreboard players set #teaching campus_modern 1
 function danny_xiaobuwan_school:modern/teaching/check_0
