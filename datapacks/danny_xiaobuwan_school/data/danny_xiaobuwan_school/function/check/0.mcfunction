@@ -81,6 +81,7 @@ execute unless block 5208 70 4815 minecraft:air unless block 5208 70 4815 nina_m
 execute unless block 5208 71 4804 minecraft:tall_grass[half=upper] unless block 5208 71 4804 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5208 71 4807 minecraft:tall_grass[half=upper] unless block 5208 71 4807 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5208 71 4808 minecraft:air unless block 5208 71 4808 nina_mc_mod:bay_park_lamp[style=0,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5208 71 4809 minecraft:tall_grass[half=upper] unless block 5208 71 4809 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5208 72 4808 minecraft:air unless block 5208 72 4808 nina_mc_mod:bay_park_lamp[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5208 73 4808 minecraft:air unless block 5208 73 4808 nina_mc_mod:bay_park_lamp[style=3,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5208 75 4800 minecraft:air unless block 5208 75 4800 nina_mc_mod:street_shop_roof[style=5,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
@@ -188,6 +189,8 @@ execute unless block 5210 71 4803 minecraft:tall_grass[half=upper] unless block 
 execute unless block 5210 71 4805 minecraft:air unless block 5210 71 4805 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5210 71 4806 minecraft:air unless block 5210 71 4806 nina_mc_mod:shop_checkout_counter[style=0,facing=south,color=cream,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5210 71 4808 minecraft:air unless block 5210 71 4808 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5210 71 4809 minecraft:tall_grass[half=upper] unless block 5210 71 4809 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5210 71 4811 minecraft:tall_grass[half=upper] unless block 5210 71 4811 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5210 72 4802 minecraft:air unless block 5210 72 4802 nina_mc_mod:street_timber_window[style=1,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5210 72 4805 minecraft:air unless block 5210 72 4805 nina_mc_mod:street_timber_window[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5210 72 4808 minecraft:air unless block 5210 72 4808 nina_mc_mod:street_timber_window[style=1,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
@@ -243,6 +246,7 @@ execute unless block 5211 71 4802 minecraft:air unless block 5211 71 4802 nina_m
 execute unless block 5211 71 4805 minecraft:air unless block 5211 71 4805 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5211 71 4806 minecraft:air unless block 5211 71 4806 nina_mc_mod:shop_checkout_counter[style=0,facing=south,color=cream,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5211 71 4808 minecraft:air unless block 5211 71 4808 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5211 71 4810 minecraft:tall_grass[half=upper] unless block 5211 71 4810 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5211 72 4802 minecraft:air unless block 5211 72 4802 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5211 72 4803 minecraft:air unless block 5211 72 4803 nina_mc_mod:shop_flower_box[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5211 72 4805 minecraft:air unless block 5211 72 4805 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] run scoreboard players set #ok school_install 0
@@ -304,6 +308,9 @@ execute unless block 5212 71 4802 minecraft:air unless block 5212 71 4802 nina_m
 execute unless block 5212 71 4805 minecraft:air unless block 5212 71 4805 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5212 71 4806 minecraft:tall_grass[half=upper] unless block 5212 71 4806 nina_mc_mod:shop_checkout_counter[style=0,facing=south,color=cream,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5212 71 4808 minecraft:air unless block 5212 71 4808 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5212 71 4809 minecraft:tall_grass[half=upper] unless block 5212 71 4809 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5212 71 4811 minecraft:tall_grass[half=upper] unless block 5212 71 4811 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5212 71 4812 minecraft:tall_grass[half=upper] unless block 5212 71 4812 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5212 72 4802 minecraft:air unless block 5212 72 4802 nina_mc_mod:street_timber_window[style=1,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5212 72 4805 minecraft:air unless block 5212 72 4805 nina_mc_mod:street_timber_window[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5212 72 4808 minecraft:air unless block 5212 72 4808 nina_mc_mod:street_timber_window[style=1,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0

@@ -161,6 +161,8 @@ fill 5227 72 4809 5231 72 4809 minecraft:air strict
 setblock 5228 72 4810 minecraft:air strict
 setblock 5230 72 4810 minecraft:air strict
 fill 5230 72 4811 5231 72 4811 minecraft:air strict
+setblock 5230 72 4812 minecraft:air strict
+setblock 5225 72 4814 minecraft:air strict
 setblock 5227 72 4815 minecraft:smooth_sandstone strict
 setblock 5231 73 4800 minecraft:air strict
 setblock 5216 73 4800 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] strict
@@ -168,15 +170,27 @@ setblock 5231 73 4801 minecraft:air strict
 setblock 5216 73 4801 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] strict
 setblock 5216 73 4802 nina_mc_mod:street_facade_wall[style=2,facing=north,color=original,lit=true] strict
 fill 5222 73 4804 5224 73 4804 minecraft:oak_leaves[persistent=true] strict
+fill 5225 73 4805 5226 73 4805 minecraft:air strict
+setblock 5230 73 4805 minecraft:air strict
 setblock 5222 73 4805 minecraft:oak_leaves[persistent=true] strict
 setblock 5224 73 4805 minecraft:oak_leaves[persistent=true] strict
 setblock 5223 73 4805 minecraft:oak_log[axis=y] strict
 setblock 5216 73 4805 nina_mc_mod:street_facade_wall[style=2,facing=north,color=original,lit=true] strict
+setblock 5228 73 4806 minecraft:air strict
+setblock 5231 73 4806 minecraft:air strict
 fill 5222 73 4806 5224 73 4806 minecraft:oak_leaves[persistent=true] strict
 setblock 5216 73 4806 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] strict
+setblock 5226 73 4807 minecraft:air strict
+fill 5228 73 4807 5229 73 4807 minecraft:air strict
 setblock 5216 73 4807 nina_mc_mod:street_facade_wall[style=0,facing=north,color=cream,lit=true] strict
+setblock 5230 73 4808 minecraft:air strict
 setblock 5225 73 4808 nina_mc_mod:bay_park_lamp[style=3,facing=north,color=original,lit=true] strict
 setblock 5216 73 4808 nina_mc_mod:street_facade_wall[style=2,facing=north,color=original,lit=true] strict
+setblock 5227 73 4809 minecraft:air strict
+setblock 5229 73 4809 minecraft:air strict
+setblock 5231 73 4809 minecraft:air strict
+setblock 5228 73 4810 minecraft:air strict
+fill 5230 73 4811 5231 73 4811 minecraft:air strict
 fill 5226 73 4814 5231 73 4814 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] strict
 fill 5226 73 4815 5229 73 4815 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] strict
 setblock 5231 73 4815 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] strict

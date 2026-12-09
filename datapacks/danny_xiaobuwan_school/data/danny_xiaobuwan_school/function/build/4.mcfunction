@@ -284,15 +284,18 @@ setblock 5244 73 4807 minecraft:smooth_sandstone strict
 setblock 5245 73 4807 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
 setblock 5247 73 4807 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
 setblock 5246 73 4807 nina_mc_mod:xiaobuwan_school_sports_paving[style=1,facing=east,color=original,lit=true] strict
+setblock 5232 73 4808 minecraft:air strict
 setblock 5243 73 4808 minecraft:air strict
 setblock 5244 73 4808 minecraft:smooth_sandstone strict
 setblock 5239 73 4808 nina_mc_mod:bay_park_lamp[style=3,facing=north,color=original,lit=true] strict
 fill 5246 73 4808 5247 73 4808 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
+setblock 5234 73 4809 minecraft:air strict
 setblock 5245 73 4809 minecraft:grass_block strict
 setblock 5244 73 4809 minecraft:smooth_sandstone strict
 fill 5236 73 4809 5242 73 4809 nina_mc_mod:street_shop_roof[style=8,facing=north,color=original,lit=true] strict
 setblock 5247 73 4809 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
 setblock 5246 73 4809 nina_mc_mod:xiaobuwan_school_sports_paving[style=2,facing=west,color=original,lit=true] strict
+setblock 5232 73 4810 minecraft:air strict
 setblock 5245 73 4810 minecraft:grass_block strict
 setblock 5244 73 4810 minecraft:smooth_sandstone strict
 setblock 5236 73 4810 nina_mc_mod:street_shop_roof[style=0,facing=north,color=original,lit=true] strict
@@ -302,6 +305,7 @@ setblock 5237 73 4810 nina_mc_mod:street_shop_roof[style=2,facing=north,color=cr
 setblock 5241 73 4810 nina_mc_mod:street_shop_roof[style=2,facing=north,color=cream,lit=true] strict
 setblock 5246 73 4810 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
 setblock 5247 73 4810 nina_mc_mod:xiaobuwan_school_sports_paving[style=2,facing=west,color=original,lit=true] strict
+setblock 5233 73 4811 minecraft:air strict
 fill 5245 73 4811 5246 73 4811 minecraft:grass_block strict
 setblock 5244 73 4811 minecraft:smooth_sandstone strict
 setblock 5236 73 4811 nina_mc_mod:street_shop_roof[style=5,facing=north,color=original,lit=true] strict
@@ -310,6 +314,7 @@ setblock 5242 73 4811 nina_mc_mod:street_shop_roof[style=5,facing=north,color=or
 setblock 5237 73 4811 nina_mc_mod:street_shop_roof[style=7,facing=north,color=cream,lit=true] strict
 setblock 5241 73 4811 nina_mc_mod:street_shop_roof[style=7,facing=north,color=cream,lit=true] strict
 setblock 5247 73 4811 nina_mc_mod:xiaobuwan_school_sports_paving[style=0,facing=north,color=original,lit=true] strict
+setblock 5233 73 4812 minecraft:air strict
 fill 5245 73 4812 5247 73 4812 minecraft:grass_block strict
 setblock 5244 73 4812 minecraft:smooth_sandstone strict
 setblock 5236 73 4812 nina_mc_mod:street_shop_roof[style=5,facing=south,color=original,lit=true] strict

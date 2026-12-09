@@ -111,9 +111,14 @@ setblock 5213 71 4807 nina_mc_mod:xiaobuwan_school_desk[style=0,facing=south,col
 setblock 5208 71 4808 nina_mc_mod:bay_park_lamp[style=0,facing=north,color=original,lit=true] strict
 setblock 5207 71 4808 nina_mc_mod:estate_fence[style=0,facing=east,color=original,lit=true,part=0] strict
 fill 5209 71 4808 5215 71 4808 nina_mc_mod:street_facade_wall[style=1,facing=north,color=original,lit=true] strict
-setblock 5213 71 4809 minecraft:air strict
+setblock 5208 71 4809 minecraft:air strict
+setblock 5210 71 4809 minecraft:air strict
+fill 5212 71 4809 5213 71 4809 minecraft:air strict
+setblock 5211 71 4810 minecraft:air strict
 fill 5214 71 4810 5215 71 4810 minecraft:air strict
-setblock 5213 71 4811 minecraft:air strict
+setblock 5210 71 4811 minecraft:air strict
+fill 5212 71 4811 5213 71 4811 minecraft:air strict
+setblock 5212 71 4812 minecraft:air strict
 setblock 5214 71 4813 minecraft:air strict
 setblock 5215 71 4814 minecraft:air strict
 setblock 5207 72 4800 nina_mc_mod:estate_fence[style=0,facing=east,color=original,lit=true,part=1] strict

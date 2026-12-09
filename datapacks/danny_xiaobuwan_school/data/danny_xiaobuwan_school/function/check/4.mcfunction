@@ -56,6 +56,8 @@ execute unless block 5232 73 4800 minecraft:grass_block unless block 5232 73 480
 execute unless block 5232 73 4801 minecraft:grass_block unless block 5232 73 4801 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5232 73 4802 minecraft:grass_block unless block 5232 73 4802 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5232 73 4804 minecraft:short_grass unless block 5232 73 4804 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5232 73 4808 minecraft:tall_grass[half=upper] unless block 5232 73 4808 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5232 73 4810 minecraft:tall_grass[half=upper] unless block 5232 73 4810 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5232 73 4814 minecraft:air unless block 5232 73 4814 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5232 73 4815 minecraft:air unless block 5232 73 4815 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5232 74 4802 minecraft:short_grass unless block 5232 74 4802 minecraft:air run scoreboard players set #ok school_install 0
@@ -121,6 +123,8 @@ execute unless block 5233 73 4801 minecraft:grass_block unless block 5233 73 480
 execute unless block 5233 73 4802 minecraft:grass_block unless block 5233 73 4802 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5233 73 4803 minecraft:grass_block unless block 5233 73 4803 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5233 73 4806 minecraft:short_grass unless block 5233 73 4806 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5233 73 4811 minecraft:tall_grass[half=upper] unless block 5233 73 4811 minecraft:air run scoreboard players set #ok school_install 0
+execute unless block 5233 73 4812 minecraft:tall_grass[half=upper] unless block 5233 73 4812 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5233 73 4814 minecraft:air unless block 5233 73 4814 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5233 73 4815 minecraft:air unless block 5233 73 4815 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5233 74 4802 minecraft:short_grass unless block 5233 74 4802 minecraft:air run scoreboard players set #ok school_install 0
@@ -185,6 +189,7 @@ execute unless block 5234 73 4802 minecraft:grass_block unless block 5234 73 480
 execute unless block 5234 73 4803 minecraft:grass_block unless block 5234 73 4803 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5234 73 4804 minecraft:grass_block unless block 5234 73 4804 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5234 73 4805 minecraft:short_grass unless block 5234 73 4805 nina_mc_mod:xiaobuwan_school_assembly_flag[style=1,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5234 73 4809 minecraft:tall_grass[half=upper] unless block 5234 73 4809 minecraft:air run scoreboard players set #ok school_install 0
 execute unless block 5234 73 4814 minecraft:air unless block 5234 73 4814 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5234 73 4815 minecraft:air unless block 5234 73 4815 nina_mc_mod:xiaobuwan_school_gate_beam[style=0,facing=south,color=original,lit=true] run scoreboard players set #ok school_install 0
 execute unless block 5234 74 4800 minecraft:grass_block unless block 5234 74 4800 minecraft:air run scoreboard players set #ok school_install 0
