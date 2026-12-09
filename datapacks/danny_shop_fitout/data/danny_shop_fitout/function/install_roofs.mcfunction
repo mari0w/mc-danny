@@ -1,0 +1,31 @@
+scoreboard players set #built danny_shop_roof 0
+# 书灯书店
+function danny_shop_fitout:roof/01_check
+# 小熊玩具屋
+function danny_shop_fitout:roof/02_check
+# 晴衣成衣
+function danny_shop_fitout:roof/03_check
+# 湾边宠物店
+function danny_shop_fitout:roof/04_check
+# 镜子理发店
+function danny_shop_fitout:roof/05_check
+# 湾里便利店
+function danny_shop_fitout:roof/06_check
+# 小布湾药店
+function danny_shop_fitout:roof/07_check
+# 四季花房
+function danny_shop_fitout:roof/08_check
+# 河湾披萨
+function danny_shop_fitout:roof/09_check
+# 河湾果市
+function danny_shop_fitout:roof/10_check
+# 炉香面包房
+function danny_shop_fitout:roof/11_check
+# 望水咖啡
+function danny_shop_fitout:roof/12_check
+# 棉花糖甜品
+function danny_shop_fitout:roof/13_check
+# 暖湾茶铺
+function danny_shop_fitout:roof/14_check
+tellraw @a {"text":"商街厚瓦屋顶已检查。符合施工条件的店铺 ","extra":[{"score":{"name":"#built","objective":"danny_shop_roof"}},{"text":" / 14"}]}
+function danny_shop_fitout:finish_roofs
