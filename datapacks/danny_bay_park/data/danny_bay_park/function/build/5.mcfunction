@@ -122,7 +122,7 @@ setblock 5351 62 4883 minecraft:dirt strict
 setblock 5351 62 4886 minecraft:dirt strict
 setblock 5351 62 4887 minecraft:dirt strict
 setblock 5351 63 4883 minecraft:grass_block strict
-setblock 5351 63 4884 minecraft:grass_block strict
+setblock 5351 63 4884 minecraft:rooted_dirt strict
 setblock 5351 63 4885 minecraft:grass_block strict
 setblock 5351 63 4886 minecraft:grass_block strict
 setblock 5351 63 4887 minecraft:grass_block strict

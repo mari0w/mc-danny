@@ -11,6 +11,7 @@ setblock 5360 68 4884 minecraft:oak_leaves[persistent=true] strict
 setblock 5360 69 4884 minecraft:oak_leaves[persistent=true] strict
 setblock 5360 69 4885 minecraft:oak_leaves[persistent=true] strict
 setblock 5361 63 4880 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] strict
+setblock 5361 63 4884 minecraft:rooted_dirt strict
 setblock 5361 64 4884 minecraft:oak_log[axis=y] strict
 setblock 5361 64 4885 minecraft:air strict
 setblock 5361 64 4887 nina_mc_mod:bay_park_stonework[style=0,facing=north,color=original,lit=true] strict
@@ -103,6 +104,7 @@ setblock 5370 68 4884 minecraft:oak_leaves[persistent=true] strict
 setblock 5370 68 4885 minecraft:oak_leaves[persistent=true] strict
 setblock 5370 69 4884 minecraft:oak_leaves[persistent=true] strict
 setblock 5371 63 4880 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] strict
+setblock 5371 63 4884 minecraft:rooted_dirt strict
 setblock 5371 64 4884 minecraft:oak_log[axis=y] strict
 setblock 5371 64 4887 nina_mc_mod:bay_park_stonework[style=0,facing=north,color=original,lit=true] strict
 setblock 5371 65 4884 minecraft:oak_log[axis=y] strict

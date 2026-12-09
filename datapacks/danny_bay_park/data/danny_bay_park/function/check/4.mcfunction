@@ -277,7 +277,7 @@ execute unless block 5357 63 4865 minecraft:air unless block 5357 63 4865 nina_m
 execute unless block 5357 63 4866 minecraft:air unless block 5357 63 4866 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
 execute unless block 5357 63 4867 minecraft:short_grass unless block 5357 63 4867 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
 execute unless block 5357 63 4868 minecraft:air unless block 5357 63 4868 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
-execute unless block 5357 63 4869 minecraft:short_grass unless block 5357 63 4869 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
+execute unless block 5357 63 4869 minecraft:short_grass unless block 5357 63 4869 minecraft:rooted_dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5357 63 4870 minecraft:air unless block 5357 63 4870 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
 execute unless block 5357 63 4871 minecraft:air unless block 5357 63 4871 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5357 63 4872 minecraft:short_grass unless block 5357 63 4872 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0

@@ -122,7 +122,7 @@ execute unless block 5351 62 4883 minecraft:air unless block 5351 62 4883 minecr
 execute unless block 5351 62 4886 minecraft:short_grass unless block 5351 62 4886 minecraft:dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5351 62 4887 minecraft:short_grass unless block 5351 62 4887 minecraft:dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5351 63 4883 minecraft:air unless block 5351 63 4883 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
-execute unless block 5351 63 4884 minecraft:air unless block 5351 63 4884 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
+execute unless block 5351 63 4884 minecraft:air unless block 5351 63 4884 minecraft:rooted_dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5351 63 4885 minecraft:air unless block 5351 63 4885 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
 execute unless block 5351 63 4886 minecraft:air unless block 5351 63 4886 minecraft:grass_block run scoreboard players set #match bay_park_setup 0
 execute unless block 5351 63 4887 minecraft:air unless block 5351 63 4887 minecraft:grass_block run scoreboard players set #match bay_park_setup 0

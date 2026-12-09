@@ -21,7 +21,7 @@ setblock 5376 69 4857 minecraft:oak_leaves[persistent=true] strict
 setblock 5376 69 4858 minecraft:oak_leaves[persistent=true] strict
 setblock 5376 70 4857 minecraft:oak_leaves[persistent=true] strict
 setblock 5376 70 4858 minecraft:oak_leaves[persistent=true] strict
-setblock 5377 63 4857 minecraft:grass_block strict
+setblock 5377 63 4857 minecraft:rooted_dirt strict
 setblock 5377 63 4863 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] strict
 setblock 5377 64 4857 minecraft:oak_log[axis=y] strict
 setblock 5377 64 4858 minecraft:air strict

@@ -145,6 +145,7 @@ execute unless block 5367 69 4869 minecraft:air unless block 5367 69 4869 minecr
 execute unless block 5367 69 4870 minecraft:air unless block 5367 69 4870 minecraft:oak_leaves[persistent=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5368 63 4864 minecraft:grass_block unless block 5368 63 4864 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5368 63 4865 minecraft:grass_block unless block 5368 63 4865 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
+execute unless block 5368 63 4869 minecraft:grass_block unless block 5368 63 4869 minecraft:rooted_dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5368 63 4871 minecraft:grass_block unless block 5368 63 4871 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5368 63 4872 minecraft:grass_block unless block 5368 63 4872 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5368 63 4873 minecraft:grass_block unless block 5368 63 4873 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0

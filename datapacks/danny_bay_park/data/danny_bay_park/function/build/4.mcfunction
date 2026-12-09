@@ -277,7 +277,7 @@ setblock 5357 63 4865 nina_mc_mod:bay_park_paving[style=0,facing=north,color=ori
 setblock 5357 63 4866 minecraft:grass_block strict
 setblock 5357 63 4867 minecraft:grass_block strict
 setblock 5357 63 4868 minecraft:grass_block strict
-setblock 5357 63 4869 minecraft:grass_block strict
+setblock 5357 63 4869 minecraft:rooted_dirt strict
 setblock 5357 63 4870 minecraft:grass_block strict
 setblock 5357 63 4871 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] strict
 setblock 5357 63 4872 nina_mc_mod:bay_park_paving[style=1,facing=north,color=original,lit=true] strict

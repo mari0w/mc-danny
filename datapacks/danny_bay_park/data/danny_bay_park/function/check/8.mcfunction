@@ -11,6 +11,7 @@ execute unless block 5360 68 4884 minecraft:air unless block 5360 68 4884 minecr
 execute unless block 5360 69 4884 minecraft:air unless block 5360 69 4884 minecraft:oak_leaves[persistent=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5360 69 4885 minecraft:air unless block 5360 69 4885 minecraft:oak_leaves[persistent=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5361 63 4880 minecraft:grass_block unless block 5361 63 4880 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
+execute unless block 5361 63 4884 minecraft:grass_block unless block 5361 63 4884 minecraft:rooted_dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5361 64 4884 minecraft:air unless block 5361 64 4884 minecraft:oak_log[axis=y] run scoreboard players set #match bay_park_setup 0
 execute unless block 5361 64 4885 minecraft:short_grass unless block 5361 64 4885 minecraft:air run scoreboard players set #match bay_park_setup 0
 execute unless block 5361 64 4887 minecraft:air unless block 5361 64 4887 nina_mc_mod:bay_park_stonework[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
@@ -103,6 +104,7 @@ execute unless block 5370 68 4884 minecraft:air unless block 5370 68 4884 minecr
 execute unless block 5370 68 4885 minecraft:air unless block 5370 68 4885 minecraft:oak_leaves[persistent=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5370 69 4884 minecraft:air unless block 5370 69 4884 minecraft:oak_leaves[persistent=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5371 63 4880 minecraft:grass_block unless block 5371 63 4880 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
+execute unless block 5371 63 4884 minecraft:grass_block unless block 5371 63 4884 minecraft:rooted_dirt run scoreboard players set #match bay_park_setup 0
 execute unless block 5371 64 4884 minecraft:air unless block 5371 64 4884 minecraft:oak_log[axis=y] run scoreboard players set #match bay_park_setup 0
 execute unless block 5371 64 4887 minecraft:air unless block 5371 64 4887 nina_mc_mod:bay_park_stonework[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_park_setup 0
 execute unless block 5371 65 4884 minecraft:air unless block 5371 65 4884 minecraft:oak_log[axis=y] run scoreboard players set #match bay_park_setup 0
