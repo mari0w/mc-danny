@@ -1,0 +1,3 @@
+# Intended for a copy of Danny: this lays out the planned lots before adding the gate.
+execute in minecraft:overworld if loaded 5184 69 4840 if loaded 5184 69 4856 if loaded 5184 69 4872 if loaded 5200 69 4840 if loaded 5200 69 4856 if loaded 5200 69 4872 if loaded 5216 69 4840 if loaded 5216 69 4856 if loaded 5216 69 4872 if loaded 5232 69 4840 if loaded 5232 69 4856 if loaded 5232 69 4872 if loaded 5248 69 4840 if loaded 5248 69 4856 if loaded 5248 69 4872 if loaded 5264 69 4840 if loaded 5264 69 4856 if loaded 5264 69 4872 run return run function danny_shop_fitout:build_residential_preview
+tellraw @a {"text":"住宅样板的区块未加载。请站在布湾里中段。","color":"yellow"}
