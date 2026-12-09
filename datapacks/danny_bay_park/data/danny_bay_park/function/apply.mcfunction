@@ -1,2 +1,1 @@
-execute if data storage danny_bay_park:install {applied:1b} run return 0
-execute in minecraft:overworld unless data storage danny_bay_park:install {active:1b} run function danny_bay_park:prepare
+return run function danny_market_park:apply

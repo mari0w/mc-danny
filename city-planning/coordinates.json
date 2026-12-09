@@ -17,6 +17,13 @@
     64,
     4901
   ],
+  "bayHeartParkXZ": {
+    "min": [5224, 4880],
+    "max": [5262, 4910],
+    "mainEntrance": [5262, 64, 4888],
+    "cafeEntrance": [5262, 64, 4904],
+    "pergolaWalkY": 67
+  },
   "communityReserveXZ": {
     "min": [
       5338,
