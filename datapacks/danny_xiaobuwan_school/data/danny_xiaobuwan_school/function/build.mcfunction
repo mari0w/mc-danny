@@ -18,3 +18,4 @@ data modify storage danny_xiaobuwan_school:build done set value 1b
 function danny_xiaobuwan_school:connect_estate
 tellraw @a {"text":"小布湾小学已建成。","color":"green"}
 function danny_xiaobuwan_school:finish
+function danny_xiaobuwan_school:modern
