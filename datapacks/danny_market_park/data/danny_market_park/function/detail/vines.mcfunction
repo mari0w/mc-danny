@@ -1,0 +1,42 @@
+scoreboard players set #match bay_detail_setup 1
+execute unless block 5237 70 4881 minecraft:air unless block 5237 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5237 70 4882 minecraft:air unless block 5237 70 4882 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5237 70 4885 minecraft:air unless block 5237 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5238 70 4881 minecraft:air unless block 5238 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5238 70 4884 minecraft:air unless block 5238 70 4884 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5238 70 4885 minecraft:air unless block 5238 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5239 70 4885 minecraft:air unless block 5239 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5240 70 4881 minecraft:air unless block 5240 70 4881 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5240 70 4882 minecraft:air unless block 5240 70 4882 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5241 70 4881 minecraft:air unless block 5241 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5241 70 4885 minecraft:air unless block 5241 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5242 70 4881 minecraft:air unless block 5242 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5242 70 4885 minecraft:air unless block 5242 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5243 70 4881 minecraft:air unless block 5243 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5243 70 4885 minecraft:air unless block 5243 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5244 70 4884 minecraft:air unless block 5244 70 4884 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5244 70 4885 minecraft:air unless block 5244 70 4885 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5245 70 4881 minecraft:air unless block 5245 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5246 70 4881 minecraft:air unless block 5246 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5246 70 4882 minecraft:air unless block 5246 70 4882 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5246 70 4885 minecraft:air unless block 5246 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5247 70 4881 minecraft:air unless block 5247 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5247 70 4884 minecraft:air unless block 5247 70 4884 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5247 70 4885 minecraft:air unless block 5247 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5248 70 4881 minecraft:air unless block 5248 70 4881 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5248 70 4885 minecraft:air unless block 5248 70 4885 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5249 70 4882 minecraft:air unless block 5249 70 4882 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5249 70 4885 minecraft:air unless block 5249 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5250 70 4881 minecraft:air unless block 5250 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5250 70 4884 minecraft:air unless block 5250 70 4884 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5251 70 4881 minecraft:air unless block 5251 70 4881 nina_mc_mod:bay_park_pergola_vine[style=2,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5251 70 4885 minecraft:air unless block 5251 70 4885 nina_mc_mod:bay_park_pergola_vine[style=2,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5252 70 4881 minecraft:air unless block 5252 70 4881 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5252 70 4882 minecraft:air unless block 5252 70 4882 nina_mc_mod:bay_park_pergola_vine[style=1,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5252 70 4885 minecraft:air unless block 5252 70 4885 nina_mc_mod:bay_park_pergola_vine[style=1,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5237 68 4880 minecraft:air unless block 5237 68 4880 nina_mc_mod:bay_park_pergola_vine[style=0,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5242 68 4880 minecraft:air unless block 5242 68 4880 nina_mc_mod:bay_park_pergola_vine[style=0,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5247 68 4880 minecraft:air unless block 5247 68 4880 nina_mc_mod:bay_park_pergola_vine[style=0,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5252 68 4880 minecraft:air unless block 5252 68 4880 nina_mc_mod:bay_park_pergola_vine[style=0,facing=south,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute if score #match bay_detail_setup matches 1 run return run function danny_market_park:detail/place_vines
+scoreboard players add #skipped bay_detail_setup 1
