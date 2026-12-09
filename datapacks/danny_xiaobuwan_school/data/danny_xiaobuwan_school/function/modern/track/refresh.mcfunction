@@ -1,0 +1,2 @@
+function danny_xiaobuwan_school:modern/track/check
+function danny_xiaobuwan_school:modern/finish
