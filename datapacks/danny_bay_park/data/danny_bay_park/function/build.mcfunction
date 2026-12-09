@@ -10,9 +10,9 @@ function danny_bay_park:build/8
 function danny_bay_park:build/9
 function danny_bay_park:build/10
 function danny_bay_park:build/11
-execute positioned 5372.05 64 4868.4 unless entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park,distance=..0.8] run summon nina_mc_mod:garden_swing ~ ~ ~ {style:3,swing_layout:2224,Rotation:[0f,0f],Tags:["danny_bay_park"]}
-execute positioned 5375.02 64 4868.4 unless entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park,distance=..0.8] run summon nina_mc_mod:garden_swing ~ ~ ~ {style:3,swing_layout:2224,Rotation:[0f,0f],Tags:["danny_bay_park"]}
-execute positioned 5374.55 64 4873.2 unless entity @e[type=nina_mc_mod:playground_slide,tag=danny_bay_park,distance=..0.8] run summon nina_mc_mod:playground_slide ~ ~ ~ {style:2,Rotation:[90f,0f],Tags:["danny_bay_park"]}
-data modify storage danny_bay_park:install applied set value 1b
-tellraw @a {"text":"湾心公园已建成。","color":"green"}
+execute unless entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park_0,x=5372.05,y=64,z=4868.4,distance=..0.85] run place template danny_bay_park:equipment_0 5372 64 4868
+execute unless entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park_1,x=5375.02,y=64,z=4868.4,distance=..0.85] run place template danny_bay_park:equipment_1 5375 64 4868
+execute unless entity @e[type=nina_mc_mod:playground_slide,tag=danny_bay_park_2,x=5374.55,y=64,z=4873.2,distance=..0.85] run place template danny_bay_park:equipment_2 5374 64 4873
+execute if entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park_0,x=5372.05,y=64,z=4868.4,distance=..0.85] if entity @e[type=nina_mc_mod:garden_swing,tag=danny_bay_park_1,x=5375.02,y=64,z=4868.4,distance=..0.85] if entity @e[type=nina_mc_mod:playground_slide,tag=danny_bay_park_2,x=5374.55,y=64,z=4873.2,distance=..0.85] run return run function danny_bay_park:complete
+tellraw @a {"text":"公园已铺设，游乐设施载入未完成。重新执行来补齐。","color":"yellow"}
 function danny_bay_park:finish
