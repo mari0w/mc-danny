@@ -1,0 +1,2 @@
+execute unless block 5232 68 4832 nina_mc_mod:street_sidewalk[style=2,facing=north,color=original,lit=true] unless block 5232 68 4832 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
+execute unless block 5232 68 4833 nina_mc_mod:street_sidewalk[style=2,facing=north,color=original,lit=true] unless block 5232 68 4833 nina_mc_mod:bay_park_paving[style=0,facing=north,color=original,lit=true] run scoreboard players set #ok school_install 0
