@@ -7,3 +7,6 @@ execute if data storage danny_shop_fitout:identity {installing:1b} run schedule 
 
 # Resume a previously started comfort pass after a server restart.
 execute if data storage danny_shop_fitout:cozy {installing:1b} run schedule function danny_shop_fitout:await_cozy 10t replace
+
+# Resume a scheduled roof replacement after a server restart.
+execute if data storage danny_shop_fitout:roofs {installing:1b} run schedule function danny_shop_fitout:await_roofs 10t replace
