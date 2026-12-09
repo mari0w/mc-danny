@@ -4,3 +4,6 @@ execute if data storage danny_shop_fitout:main_access {installing:1b} run schedu
 
 # Resume a sign installation started before a server restart.
 execute if data storage danny_shop_fitout:identity {installing:1b} run schedule function danny_shop_fitout:await_identity 10t replace
+
+# Resume a previously started comfort pass after a server restart.
+execute if data storage danny_shop_fitout:cozy {installing:1b} run schedule function danny_shop_fitout:await_cozy 10t replace
