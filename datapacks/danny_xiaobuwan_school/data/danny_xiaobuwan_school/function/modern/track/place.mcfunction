@@ -5,3 +5,4 @@ execute unless block 5253 73 4800 nina_mc_mod:xiaobuwan_football_markings[facing
 execute unless block 5261 73 4797 nina_mc_mod:xiaobuwan_basketball_key[facing=south,style=8,color=original,lit=true] run return 0
 data modify storage danny_xiaobuwan_school:modern track_done set value 1b
 tellraw @a {"text":"小布湾小学跑道和球场标线已更新。","color":"green"}
+function danny_xiaobuwan_school:modern/play/check
