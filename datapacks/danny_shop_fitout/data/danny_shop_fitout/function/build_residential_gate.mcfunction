@@ -87,6 +87,10 @@ execute if block 5258 70 4864 minecraft:chiseled_stone_bricks run setblock 5258 
 execute if block 5258 70 4865 minecraft:stone_button run setblock 5258 70 4865 minecraft:air strict
 execute if block 5260 70 4864 minecraft:chiseled_stone_bricks run setblock 5260 70 4864 minecraft:air strict
 execute if block 5260 70 4865 minecraft:stone_button run setblock 5260 70 4865 minecraft:air strict
+execute if block 5202 71 4860 minecraft:stone_bricks run setblock 5202 71 4860 minecraft:air strict
+execute if block 5202 72 4860 minecraft:stone_bricks run setblock 5202 72 4860 minecraft:air strict
+execute if block 5202 71 4865 minecraft:stone_bricks run setblock 5202 71 4865 minecraft:air strict
+execute if block 5202 72 4865 minecraft:stone_bricks run setblock 5202 72 4865 minecraft:air strict
 fill 5202 66 4847 5202 68 4847 minecraft:smooth_sandstone strict
 setblock 5202 69 4847 nina_mc_mod:estate_wall[facing=north,style=1,color=original] strict
 setblock 5202 70 4847 nina_mc_mod:estate_wall[facing=north,style=2,color=original] strict
@@ -657,24 +661,17 @@ setblock 5200 68 4864 minecraft:polished_andesite strict
 setblock 5201 68 4864 minecraft:polished_andesite strict
 setblock 5200 69 4858 nina_mc_mod:estate_wall[facing=west,style=4,color=original] strict
 setblock 5200 69 4868 nina_mc_mod:estate_wall[facing=west,style=4,color=original] strict
-setblock 5201 68 4854 minecraft:polished_andesite strict
-setblock 5201 69 4854 minecraft:smooth_sandstone strict
-setblock 5201 68 4855 minecraft:polished_andesite strict
-setblock 5201 69 4855 minecraft:smooth_sandstone strict
-setblock 5201 68 4856 minecraft:polished_andesite strict
-setblock 5201 69 4856 minecraft:smooth_sandstone strict
-setblock 5201 70 4856 nina_mc_mod:estate_nameplate_panel[facing=west,style=1,color=original] strict
-setblock 5201 70 4855 nina_mc_mod:estate_nameplate[facing=west,style=1,color=original] strict
-setblock 5201 70 4854 nina_mc_mod:estate_nameplate_panel[facing=west,style=1,color=original] strict
-data merge block 5201 70 4855 {shop_sign_text:{first:"布湾里",second:"西门  W1",filtered_first:"布湾里",filtered_second:"西门  W1",open:1b}}
-setblock 5201 69 4853 nina_mc_mod:estate_wall[facing=west,style=4,color=original] strict
-setblock 5201 69 4857 nina_mc_mod:estate_wall[facing=west,style=4,color=original] strict
-setblock 5200 68 4852 minecraft:grass_block strict
-setblock 5200 69 4852 minecraft:short_grass strict
-setblock 5200 68 4854 minecraft:grass_block strict
-setblock 5200 69 4854 minecraft:short_grass strict
-setblock 5200 68 4856 minecraft:grass_block strict
-setblock 5200 69 4856 minecraft:short_grass strict
+setblock 5201 68 4869 minecraft:polished_andesite strict
+setblock 5201 69 4869 minecraft:smooth_sandstone strict
+setblock 5201 68 4870 minecraft:polished_andesite strict
+setblock 5201 69 4870 minecraft:smooth_sandstone strict
+setblock 5201 68 4871 minecraft:polished_andesite strict
+setblock 5201 69 4871 minecraft:smooth_sandstone strict
+setblock 5201 70 4871 nina_mc_mod:estate_nameplate_panel[facing=west,style=1,color=original] strict
+setblock 5201 70 4870 nina_mc_mod:estate_nameplate[facing=west,style=1,color=original] strict
+setblock 5201 70 4869 nina_mc_mod:estate_nameplate_panel[facing=west,style=1,color=original] strict
+data merge block 5201 70 4870 {shop_sign_text:{first:"布湾里",second:"西门  W1",filtered_first:"布湾里",filtered_second:"西门  W1",open:1b}}
+setblock 5201 69 4872 nina_mc_mod:estate_wall[facing=west,style=4,color=original] strict
 setblock 5256 68 4865 minecraft:polished_andesite strict
 setblock 5256 69 4865 minecraft:air strict
 setblock 5257 68 4865 minecraft:polished_andesite strict
