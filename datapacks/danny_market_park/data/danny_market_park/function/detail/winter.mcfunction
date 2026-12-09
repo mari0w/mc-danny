@@ -27,8 +27,8 @@ execute unless block 5261 66 4891 minecraft:air unless block 5261 66 4891 nina_m
 execute unless block 5261 66 4892 minecraft:air unless block 5261 66 4892 nina_mc_mod:christmas_tree[part=25,style=1,color=original] run scoreboard players set #match bay_detail_setup 0
 execute unless block 5261 66 4893 minecraft:air unless block 5261 66 4893 nina_mc_mod:christmas_tree[part=26,style=1,color=original] run scoreboard players set #match bay_detail_setup 0
 execute unless block 5260 67 4892 minecraft:air unless block 5260 67 4892 nina_mc_mod:christmas_tree[part=27,style=1,color=original] run scoreboard players set #match bay_detail_setup 0
-execute unless block 5261 64 4894 minecraft:air unless block 5261 64 4894 nina_mc_mod:christmas_gift_box[style=0,facing=north,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
-execute unless block 5258 64 4892 minecraft:air unless block 5258 64 4892 nina_mc_mod:christmas_gift_box[style=2,facing=east,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
-execute unless block 5262 64 4893 minecraft:air unless block 5262 64 4893 nina_mc_mod:christmas_gift_box[style=4,facing=west,color=original,lit=true] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5261 64 4894 minecraft:air unless block 5261 64 4894 nina_mc_mod:christmas_gift_box[style=0,facing=north,color=original] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5258 64 4892 minecraft:air unless block 5258 64 4892 nina_mc_mod:christmas_gift_box[style=2,facing=east,color=original] run scoreboard players set #match bay_detail_setup 0
+execute unless block 5262 64 4893 minecraft:air unless block 5262 64 4893 nina_mc_mod:christmas_gift_box[style=4,facing=west,color=original] run scoreboard players set #match bay_detail_setup 0
 execute if score #match bay_detail_setup matches 1 run return run function danny_market_park:detail/place_winter
 scoreboard players add #skipped bay_detail_setup 1

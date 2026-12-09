@@ -26,8 +26,8 @@ execute if block 5261 66 4891 minecraft:air run setblock 5261 66 4891 nina_mc_mo
 execute if block 5261 66 4892 minecraft:air run setblock 5261 66 4892 nina_mc_mod:christmas_tree[part=25,style=1,color=original] strict
 execute if block 5261 66 4893 minecraft:air run setblock 5261 66 4893 nina_mc_mod:christmas_tree[part=26,style=1,color=original] strict
 execute if block 5260 67 4892 minecraft:air run setblock 5260 67 4892 nina_mc_mod:christmas_tree[part=27,style=1,color=original] strict
-execute if block 5261 64 4894 minecraft:air run setblock 5261 64 4894 nina_mc_mod:christmas_gift_box[style=0,facing=north,color=original,lit=true] strict
-execute if block 5258 64 4892 minecraft:air run setblock 5258 64 4892 nina_mc_mod:christmas_gift_box[style=2,facing=east,color=original,lit=true] strict
-execute if block 5262 64 4893 minecraft:air run setblock 5262 64 4893 nina_mc_mod:christmas_gift_box[style=4,facing=west,color=original,lit=true] strict
+execute if block 5261 64 4894 minecraft:air run setblock 5261 64 4894 nina_mc_mod:christmas_gift_box[style=0,facing=north,color=original] strict
+execute if block 5258 64 4892 minecraft:air run setblock 5258 64 4892 nina_mc_mod:christmas_gift_box[style=2,facing=east,color=original] strict
+execute if block 5262 64 4893 minecraft:air run setblock 5262 64 4893 nina_mc_mod:christmas_gift_box[style=4,facing=west,color=original] strict
 data modify storage danny_market_park:details winter set value 1b
 scoreboard players add #built bay_detail_setup 1
