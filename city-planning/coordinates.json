@@ -24,6 +24,12 @@
     "cafeEntrance": [5262, 64, 4904],
     "pergolaWalkY": 67
   },
+  "bayBridgeCinema": {
+    "min": [5350, 4851],
+    "max": [5380, 4884],
+    "entry": [5365, 64, 4884],
+    "screen": [5365, 72, 4853]
+  },
   "communityReserveXZ": {
     "min": [
       5338,
