@@ -19,4 +19,5 @@ function buwanli_cinema:screen
 data modify storage buwanli_cinema:build completed set value 1b
 data modify storage buwanli_cinema:build bridge_site set value 1b
 function buwanli_cinema:facade/apply
-tellraw @a {"text":"湾桥影院已施工，64 个座席。商街过桥后，沿北侧铺装进入。","color":"gold"}
+function #buwanli_cinema:auditorium_start
+tellraw @a {"text":"湾桥影院主体已完成，正在装配影厅。","color":"gold"}
