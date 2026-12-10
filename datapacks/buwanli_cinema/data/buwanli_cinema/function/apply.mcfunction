@@ -1,4 +1,5 @@
 execute if data storage buwanli_cinema:build {completed:1b} run return 0
+execute if block 5358 68 4853 nina_mc_mod:cinema_screen_panel run return 0
 execute unless block 5350 63 4860 minecraft:air run return run function buwanli_cinema:site_conflict
 execute unless block 5355 63 4866 minecraft:air run return run function buwanli_cinema:site_conflict
 execute unless block 5364 63 4872 minecraft:grass_block run return run function buwanli_cinema:site_conflict

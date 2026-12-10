@@ -1,3 +1,4 @@
+fill 5350 64 4851 5380 66 4884 minecraft:air strict
 fill 5350 54 4851 5350 62 4851 minecraft:stone
 setblock 5350 62 4851 minecraft:stone_bricks
 fill 5350 57 4852 5350 62 4852 minecraft:stone
@@ -303,7 +304,7 @@ setblock 5380 62 4857 minecraft:stone_bricks
 fill 5380 54 4858 5380 62 4858 minecraft:stone
 setblock 5380 62 4858 minecraft:stone_bricks
 fill 5350 63 4851 5380 63 4884 minecraft:polished_andesite
-fill 5350 64 4851 5380 66 4884 minecraft:air
+fill 5350 64 4885 5380 66 4887 minecraft:air strict
 fill 5350 61 4885 5350 62 4885 minecraft:stone
 setblock 5350 62 4885 minecraft:stone_bricks
 fill 5350 61 4886 5350 62 4886 minecraft:stone
@@ -315,7 +316,7 @@ setblock 5351 62 4886 minecraft:stone_bricks
 setblock 5351 62 4887 minecraft:stone
 setblock 5351 62 4887 minecraft:stone_bricks
 fill 5350 63 4885 5380 63 4887 minecraft:smooth_stone
-fill 5350 64 4885 5380 66 4887 minecraft:air
+fill 5346 64 4885 5349 66 4887 minecraft:air strict
 setblock 5346 62 4886 minecraft:stone
 setblock 5346 62 4886 minecraft:stone_bricks
 fill 5346 58 4887 5346 62 4887 minecraft:stone
@@ -337,7 +338,6 @@ setblock 5349 62 4886 minecraft:stone_bricks
 fill 5349 60 4887 5349 62 4887 minecraft:stone
 setblock 5349 62 4887 minecraft:stone_bricks
 fill 5346 63 4885 5349 63 4887 minecraft:stone_bricks
-fill 5346 64 4885 5349 66 4887 minecraft:air
 fill 5346 64 4885 5349 64 4885 minecraft:stone_brick_wall
 fill 5346 64 4886 5346 64 4887 minecraft:stone_brick_wall
 fill 5380 64 4885 5380 64 4887 minecraft:stone_brick_wall
