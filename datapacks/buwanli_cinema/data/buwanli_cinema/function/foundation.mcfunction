@@ -1,4 +1,282 @@
-fill 5350 64 4851 5380 66 4884 minecraft:air strict
+fill 5342 64 4851 5372 66 4884 minecraft:air strict
+fill 5342 53 4851 5342 62 4851 minecraft:stone
+setblock 5342 62 4851 minecraft:stone_bricks
+fill 5342 57 4852 5342 62 4852 minecraft:stone
+setblock 5342 62 4852 minecraft:stone_bricks
+fill 5342 58 4853 5342 62 4853 minecraft:stone
+setblock 5342 62 4853 minecraft:stone_bricks
+fill 5342 59 4854 5342 62 4854 minecraft:stone
+setblock 5342 62 4854 minecraft:stone_bricks
+fill 5342 59 4855 5342 62 4855 minecraft:stone
+setblock 5342 62 4855 minecraft:stone_bricks
+fill 5342 60 4856 5342 62 4856 minecraft:stone
+setblock 5342 62 4856 minecraft:stone_bricks
+fill 5342 60 4857 5342 62 4857 minecraft:stone
+setblock 5342 62 4857 minecraft:stone_bricks
+fill 5342 60 4858 5342 62 4858 minecraft:stone
+setblock 5342 62 4858 minecraft:stone_bricks
+fill 5342 60 4859 5342 62 4859 minecraft:stone
+setblock 5342 62 4859 minecraft:stone_bricks
+fill 5342 61 4860 5342 62 4860 minecraft:stone
+setblock 5342 62 4860 minecraft:stone_bricks
+fill 5342 61 4861 5342 62 4861 minecraft:stone
+setblock 5342 62 4861 minecraft:stone_bricks
+fill 5342 61 4862 5342 62 4862 minecraft:stone
+setblock 5342 62 4862 minecraft:stone_bricks
+fill 5342 61 4863 5342 62 4863 minecraft:stone
+setblock 5342 62 4863 minecraft:stone_bricks
+setblock 5342 62 4864 minecraft:stone
+setblock 5342 62 4864 minecraft:stone_bricks
+setblock 5342 62 4865 minecraft:stone
+setblock 5342 62 4865 minecraft:stone_bricks
+setblock 5342 62 4866 minecraft:stone
+setblock 5342 62 4866 minecraft:stone_bricks
+setblock 5342 62 4867 minecraft:stone
+setblock 5342 62 4867 minecraft:stone_bricks
+setblock 5342 62 4868 minecraft:stone
+setblock 5342 62 4868 minecraft:stone_bricks
+fill 5343 52 4851 5343 62 4851 minecraft:stone
+setblock 5343 62 4851 minecraft:stone_bricks
+fill 5343 57 4852 5343 62 4852 minecraft:stone
+setblock 5343 62 4852 minecraft:stone_bricks
+fill 5343 58 4853 5343 62 4853 minecraft:stone
+setblock 5343 62 4853 minecraft:stone_bricks
+fill 5343 59 4854 5343 62 4854 minecraft:stone
+setblock 5343 62 4854 minecraft:stone_bricks
+fill 5343 59 4855 5343 62 4855 minecraft:stone
+setblock 5343 62 4855 minecraft:stone_bricks
+fill 5343 60 4856 5343 62 4856 minecraft:stone
+setblock 5343 62 4856 minecraft:stone_bricks
+fill 5343 60 4857 5343 62 4857 minecraft:stone
+setblock 5343 62 4857 minecraft:stone_bricks
+fill 5343 60 4858 5343 62 4858 minecraft:stone
+setblock 5343 62 4858 minecraft:stone_bricks
+fill 5343 60 4859 5343 62 4859 minecraft:stone
+setblock 5343 62 4859 minecraft:stone_bricks
+fill 5343 61 4860 5343 62 4860 minecraft:stone
+setblock 5343 62 4860 minecraft:stone_bricks
+fill 5343 61 4861 5343 62 4861 minecraft:stone
+setblock 5343 62 4861 minecraft:stone_bricks
+fill 5343 61 4862 5343 62 4862 minecraft:stone
+setblock 5343 62 4862 minecraft:stone_bricks
+fill 5343 61 4863 5343 62 4863 minecraft:stone
+setblock 5343 62 4863 minecraft:stone_bricks
+fill 5343 61 4864 5343 62 4864 minecraft:stone
+setblock 5343 62 4864 minecraft:stone_bricks
+setblock 5343 62 4865 minecraft:stone
+setblock 5343 62 4865 minecraft:stone_bricks
+setblock 5343 62 4866 minecraft:stone
+setblock 5343 62 4866 minecraft:stone_bricks
+setblock 5343 62 4867 minecraft:stone
+setblock 5343 62 4867 minecraft:stone_bricks
+setblock 5343 62 4868 minecraft:stone
+setblock 5343 62 4868 minecraft:stone_bricks
+fill 5344 52 4851 5344 62 4851 minecraft:stone
+setblock 5344 62 4851 minecraft:stone_bricks
+fill 5344 57 4852 5344 62 4852 minecraft:stone
+setblock 5344 62 4852 minecraft:stone_bricks
+fill 5344 58 4853 5344 62 4853 minecraft:stone
+setblock 5344 62 4853 minecraft:stone_bricks
+fill 5344 59 4854 5344 62 4854 minecraft:stone
+setblock 5344 62 4854 minecraft:stone_bricks
+fill 5344 59 4855 5344 62 4855 minecraft:stone
+setblock 5344 62 4855 minecraft:stone_bricks
+fill 5344 59 4856 5344 62 4856 minecraft:stone
+setblock 5344 62 4856 minecraft:stone_bricks
+fill 5344 60 4857 5344 62 4857 minecraft:stone
+setblock 5344 62 4857 minecraft:stone_bricks
+fill 5344 60 4858 5344 62 4858 minecraft:stone
+setblock 5344 62 4858 minecraft:stone_bricks
+fill 5344 60 4859 5344 62 4859 minecraft:stone
+setblock 5344 62 4859 minecraft:stone_bricks
+fill 5344 60 4860 5344 62 4860 minecraft:stone
+setblock 5344 62 4860 minecraft:stone_bricks
+fill 5344 61 4861 5344 62 4861 minecraft:stone
+setblock 5344 62 4861 minecraft:stone_bricks
+fill 5344 61 4862 5344 62 4862 minecraft:stone
+setblock 5344 62 4862 minecraft:stone_bricks
+fill 5344 61 4863 5344 62 4863 minecraft:stone
+setblock 5344 62 4863 minecraft:stone_bricks
+fill 5344 61 4864 5344 62 4864 minecraft:stone
+setblock 5344 62 4864 minecraft:stone_bricks
+setblock 5344 62 4865 minecraft:stone
+setblock 5344 62 4865 minecraft:stone_bricks
+setblock 5344 62 4866 minecraft:stone
+setblock 5344 62 4866 minecraft:stone_bricks
+setblock 5344 62 4867 minecraft:stone
+setblock 5344 62 4867 minecraft:stone_bricks
+fill 5345 52 4851 5345 62 4851 minecraft:stone
+setblock 5345 62 4851 minecraft:stone_bricks
+fill 5345 57 4852 5345 62 4852 minecraft:stone
+setblock 5345 62 4852 minecraft:stone_bricks
+fill 5345 58 4853 5345 62 4853 minecraft:stone
+setblock 5345 62 4853 minecraft:stone_bricks
+fill 5345 59 4854 5345 62 4854 minecraft:stone
+setblock 5345 62 4854 minecraft:stone_bricks
+fill 5345 59 4855 5345 62 4855 minecraft:stone
+setblock 5345 62 4855 minecraft:stone_bricks
+fill 5345 59 4856 5345 62 4856 minecraft:stone
+setblock 5345 62 4856 minecraft:stone_bricks
+fill 5345 60 4857 5345 62 4857 minecraft:stone
+setblock 5345 62 4857 minecraft:stone_bricks
+fill 5345 60 4858 5345 62 4858 minecraft:stone
+setblock 5345 62 4858 minecraft:stone_bricks
+fill 5345 60 4859 5345 62 4859 minecraft:stone
+setblock 5345 62 4859 minecraft:stone_bricks
+fill 5345 60 4860 5345 62 4860 minecraft:stone
+setblock 5345 62 4860 minecraft:stone_bricks
+fill 5345 61 4861 5345 62 4861 minecraft:stone
+setblock 5345 62 4861 minecraft:stone_bricks
+fill 5345 61 4862 5345 62 4862 minecraft:stone
+setblock 5345 62 4862 minecraft:stone_bricks
+fill 5345 61 4863 5345 62 4863 minecraft:stone
+setblock 5345 62 4863 minecraft:stone_bricks
+fill 5345 61 4864 5345 62 4864 minecraft:stone
+setblock 5345 62 4864 minecraft:stone_bricks
+setblock 5345 62 4865 minecraft:stone
+setblock 5345 62 4865 minecraft:stone_bricks
+setblock 5345 62 4866 minecraft:stone
+setblock 5345 62 4866 minecraft:stone_bricks
+setblock 5345 62 4867 minecraft:stone
+setblock 5345 62 4867 minecraft:stone_bricks
+fill 5346 53 4851 5346 62 4851 minecraft:stone
+setblock 5346 62 4851 minecraft:stone_bricks
+fill 5346 57 4852 5346 62 4852 minecraft:stone
+setblock 5346 62 4852 minecraft:stone_bricks
+fill 5346 58 4853 5346 62 4853 minecraft:stone
+setblock 5346 62 4853 minecraft:stone_bricks
+fill 5346 59 4854 5346 62 4854 minecraft:stone
+setblock 5346 62 4854 minecraft:stone_bricks
+fill 5346 59 4855 5346 62 4855 minecraft:stone
+setblock 5346 62 4855 minecraft:stone_bricks
+fill 5346 59 4856 5346 62 4856 minecraft:stone
+setblock 5346 62 4856 minecraft:stone_bricks
+fill 5346 60 4857 5346 62 4857 minecraft:stone
+setblock 5346 62 4857 minecraft:stone_bricks
+fill 5346 60 4858 5346 62 4858 minecraft:stone
+setblock 5346 62 4858 minecraft:stone_bricks
+fill 5346 60 4859 5346 62 4859 minecraft:stone
+setblock 5346 62 4859 minecraft:stone_bricks
+fill 5346 61 4860 5346 62 4860 minecraft:stone
+setblock 5346 62 4860 minecraft:stone_bricks
+fill 5346 61 4861 5346 62 4861 minecraft:stone
+setblock 5346 62 4861 minecraft:stone_bricks
+fill 5346 61 4862 5346 62 4862 minecraft:stone
+setblock 5346 62 4862 minecraft:stone_bricks
+fill 5346 61 4863 5346 62 4863 minecraft:stone
+setblock 5346 62 4863 minecraft:stone_bricks
+setblock 5346 62 4864 minecraft:stone
+setblock 5346 62 4864 minecraft:stone_bricks
+setblock 5346 62 4865 minecraft:stone
+setblock 5346 62 4865 minecraft:stone_bricks
+setblock 5346 62 4866 minecraft:stone
+setblock 5346 62 4866 minecraft:stone_bricks
+setblock 5346 62 4867 minecraft:stone
+setblock 5346 62 4867 minecraft:stone_bricks
+fill 5347 53 4851 5347 62 4851 minecraft:stone
+setblock 5347 62 4851 minecraft:stone_bricks
+fill 5347 57 4852 5347 62 4852 minecraft:stone
+setblock 5347 62 4852 minecraft:stone_bricks
+fill 5347 58 4853 5347 62 4853 minecraft:stone
+setblock 5347 62 4853 minecraft:stone_bricks
+fill 5347 59 4854 5347 62 4854 minecraft:stone
+setblock 5347 62 4854 minecraft:stone_bricks
+fill 5347 59 4855 5347 62 4855 minecraft:stone
+setblock 5347 62 4855 minecraft:stone_bricks
+fill 5347 59 4856 5347 62 4856 minecraft:stone
+setblock 5347 62 4856 minecraft:stone_bricks
+fill 5347 60 4857 5347 62 4857 minecraft:stone
+setblock 5347 62 4857 minecraft:stone_bricks
+fill 5347 60 4858 5347 62 4858 minecraft:stone
+setblock 5347 62 4858 minecraft:stone_bricks
+fill 5347 60 4859 5347 62 4859 minecraft:stone
+setblock 5347 62 4859 minecraft:stone_bricks
+fill 5347 61 4860 5347 62 4860 minecraft:stone
+setblock 5347 62 4860 minecraft:stone_bricks
+fill 5347 61 4861 5347 62 4861 minecraft:stone
+setblock 5347 62 4861 minecraft:stone_bricks
+fill 5347 61 4862 5347 62 4862 minecraft:stone
+setblock 5347 62 4862 minecraft:stone_bricks
+fill 5347 61 4863 5347 62 4863 minecraft:stone
+setblock 5347 62 4863 minecraft:stone_bricks
+setblock 5347 62 4864 minecraft:stone
+setblock 5347 62 4864 minecraft:stone_bricks
+setblock 5347 62 4865 minecraft:stone
+setblock 5347 62 4865 minecraft:stone_bricks
+setblock 5347 62 4866 minecraft:stone
+setblock 5347 62 4866 minecraft:stone_bricks
+setblock 5347 62 4867 minecraft:stone
+setblock 5347 62 4867 minecraft:stone_bricks
+fill 5348 53 4851 5348 62 4851 minecraft:stone
+setblock 5348 62 4851 minecraft:stone_bricks
+fill 5348 57 4852 5348 62 4852 minecraft:stone
+setblock 5348 62 4852 minecraft:stone_bricks
+fill 5348 58 4853 5348 62 4853 minecraft:stone
+setblock 5348 62 4853 minecraft:stone_bricks
+fill 5348 59 4854 5348 62 4854 minecraft:stone
+setblock 5348 62 4854 minecraft:stone_bricks
+fill 5348 59 4855 5348 62 4855 minecraft:stone
+setblock 5348 62 4855 minecraft:stone_bricks
+fill 5348 60 4856 5348 62 4856 minecraft:stone
+setblock 5348 62 4856 minecraft:stone_bricks
+fill 5348 60 4857 5348 62 4857 minecraft:stone
+setblock 5348 62 4857 minecraft:stone_bricks
+fill 5348 60 4858 5348 62 4858 minecraft:stone
+setblock 5348 62 4858 minecraft:stone_bricks
+fill 5348 60 4859 5348 62 4859 minecraft:stone
+setblock 5348 62 4859 minecraft:stone_bricks
+fill 5348 61 4860 5348 62 4860 minecraft:stone
+setblock 5348 62 4860 minecraft:stone_bricks
+fill 5348 61 4861 5348 62 4861 minecraft:stone
+setblock 5348 62 4861 minecraft:stone_bricks
+fill 5348 61 4862 5348 62 4862 minecraft:stone
+setblock 5348 62 4862 minecraft:stone_bricks
+setblock 5348 62 4863 minecraft:stone
+setblock 5348 62 4863 minecraft:stone_bricks
+setblock 5348 62 4864 minecraft:stone
+setblock 5348 62 4864 minecraft:stone_bricks
+setblock 5348 62 4865 minecraft:stone
+setblock 5348 62 4865 minecraft:stone_bricks
+setblock 5348 62 4866 minecraft:stone
+setblock 5348 62 4866 minecraft:stone_bricks
+setblock 5348 62 4867 minecraft:stone
+setblock 5348 62 4867 minecraft:stone_bricks
+fill 5349 54 4851 5349 62 4851 minecraft:stone
+setblock 5349 62 4851 minecraft:stone_bricks
+fill 5349 57 4852 5349 62 4852 minecraft:stone
+setblock 5349 62 4852 minecraft:stone_bricks
+fill 5349 58 4853 5349 62 4853 minecraft:stone
+setblock 5349 62 4853 minecraft:stone_bricks
+fill 5349 59 4854 5349 62 4854 minecraft:stone
+setblock 5349 62 4854 minecraft:stone_bricks
+fill 5349 59 4855 5349 62 4855 minecraft:stone
+setblock 5349 62 4855 minecraft:stone_bricks
+fill 5349 60 4856 5349 62 4856 minecraft:stone
+setblock 5349 62 4856 minecraft:stone_bricks
+fill 5349 60 4857 5349 62 4857 minecraft:stone
+setblock 5349 62 4857 minecraft:stone_bricks
+fill 5349 60 4858 5349 62 4858 minecraft:stone
+setblock 5349 62 4858 minecraft:stone_bricks
+fill 5349 61 4859 5349 62 4859 minecraft:stone
+setblock 5349 62 4859 minecraft:stone_bricks
+fill 5349 61 4860 5349 62 4860 minecraft:stone
+setblock 5349 62 4860 minecraft:stone_bricks
+fill 5349 61 4861 5349 62 4861 minecraft:stone
+setblock 5349 62 4861 minecraft:stone_bricks
+fill 5349 61 4862 5349 62 4862 minecraft:stone
+setblock 5349 62 4862 minecraft:stone_bricks
+setblock 5349 62 4863 minecraft:stone
+setblock 5349 62 4863 minecraft:stone_bricks
+setblock 5349 62 4864 minecraft:stone
+setblock 5349 62 4864 minecraft:stone_bricks
+setblock 5349 62 4865 minecraft:stone
+setblock 5349 62 4865 minecraft:stone_bricks
+setblock 5349 62 4866 minecraft:stone
+setblock 5349 62 4866 minecraft:stone_bricks
+setblock 5349 62 4867 minecraft:stone
+setblock 5349 62 4867 minecraft:stone_bricks
+setblock 5349 62 4884 minecraft:stone
+setblock 5349 62 4884 minecraft:stone_bricks
 fill 5350 54 4851 5350 62 4851 minecraft:stone
 setblock 5350 62 4851 minecraft:stone_bricks
 fill 5350 57 4852 5350 62 4852 minecraft:stone
@@ -299,24 +577,10 @@ setblock 5362 62 4852 minecraft:stone
 setblock 5362 62 4852 minecraft:stone_bricks
 setblock 5362 62 4853 minecraft:stone
 setblock 5362 62 4853 minecraft:stone_bricks
-fill 5380 55 4857 5380 62 4857 minecraft:stone
-setblock 5380 62 4857 minecraft:stone_bricks
-fill 5380 54 4858 5380 62 4858 minecraft:stone
-setblock 5380 62 4858 minecraft:stone_bricks
-fill 5350 63 4851 5380 63 4884 minecraft:polished_andesite
-fill 5350 64 4885 5380 66 4887 minecraft:air strict
-fill 5350 61 4885 5350 62 4885 minecraft:stone
-setblock 5350 62 4885 minecraft:stone_bricks
-fill 5350 61 4886 5350 62 4886 minecraft:stone
-setblock 5350 62 4886 minecraft:stone_bricks
-fill 5350 61 4887 5350 62 4887 minecraft:stone
-setblock 5350 62 4887 minecraft:stone_bricks
-setblock 5351 62 4886 minecraft:stone
-setblock 5351 62 4886 minecraft:stone_bricks
-setblock 5351 62 4887 minecraft:stone
-setblock 5351 62 4887 minecraft:stone_bricks
-fill 5350 63 4885 5380 63 4887 minecraft:smooth_stone
-fill 5346 64 4885 5349 66 4887 minecraft:air strict
+fill 5342 63 4851 5372 63 4884 minecraft:polished_andesite
+fill 5342 64 4885 5372 66 4887 minecraft:air strict
+fill 5345 61 4887 5345 62 4887 minecraft:stone
+setblock 5345 62 4887 minecraft:stone_bricks
 setblock 5346 62 4886 minecraft:stone
 setblock 5346 62 4886 minecraft:stone_bricks
 fill 5346 58 4887 5346 62 4887 minecraft:stone
@@ -337,17 +601,26 @@ fill 5349 60 4886 5349 62 4886 minecraft:stone
 setblock 5349 62 4886 minecraft:stone_bricks
 fill 5349 60 4887 5349 62 4887 minecraft:stone
 setblock 5349 62 4887 minecraft:stone_bricks
-fill 5346 63 4885 5349 63 4887 minecraft:stone_bricks
-fill 5346 64 4885 5349 64 4885 minecraft:stone_brick_wall
-fill 5346 64 4886 5346 64 4887 minecraft:stone_brick_wall
-fill 5380 64 4885 5380 64 4887 minecraft:stone_brick_wall
-fill 5353 63 4885 5353 63 4887 minecraft:polished_andesite
-fill 5357 63 4885 5357 63 4887 minecraft:polished_andesite
-fill 5373 63 4885 5373 63 4887 minecraft:polished_andesite
-fill 5377 63 4885 5377 63 4887 minecraft:polished_andesite
-fill 5362 63 4885 5368 63 4887 minecraft:polished_diorite
-fill 5350 63 4887 5379 63 4887 minecraft:smooth_stone
-setblock 5351 63 4886 minecraft:ochre_froglight
-setblock 5360 63 4886 minecraft:ochre_froglight
-setblock 5370 63 4886 minecraft:ochre_froglight
-setblock 5379 63 4886 minecraft:ochre_froglight
+fill 5350 61 4885 5350 62 4885 minecraft:stone
+setblock 5350 62 4885 minecraft:stone_bricks
+fill 5350 61 4886 5350 62 4886 minecraft:stone
+setblock 5350 62 4886 minecraft:stone_bricks
+fill 5350 61 4887 5350 62 4887 minecraft:stone
+setblock 5350 62 4887 minecraft:stone_bricks
+setblock 5351 62 4886 minecraft:stone
+setblock 5351 62 4886 minecraft:stone_bricks
+setblock 5351 62 4887 minecraft:stone
+setblock 5351 62 4887 minecraft:stone_bricks
+fill 5342 63 4885 5372 63 4887 minecraft:smooth_stone
+fill 5342 64 4885 5342 64 4887 minecraft:stone_brick_wall
+fill 5372 64 4885 5372 64 4887 minecraft:stone_brick_wall
+fill 5345 63 4885 5345 63 4887 minecraft:polished_andesite
+fill 5349 63 4885 5349 63 4887 minecraft:polished_andesite
+fill 5365 63 4885 5365 63 4887 minecraft:polished_andesite
+fill 5369 63 4885 5369 63 4887 minecraft:polished_andesite
+fill 5354 63 4885 5360 63 4887 minecraft:polished_diorite
+fill 5342 63 4887 5371 63 4887 minecraft:smooth_stone
+setblock 5343 63 4886 minecraft:ochre_froglight
+setblock 5352 63 4886 minecraft:ochre_froglight
+setblock 5362 63 4886 minecraft:ochre_froglight
+setblock 5371 63 4886 minecraft:ochre_froglight
