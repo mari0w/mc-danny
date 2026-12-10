@@ -16,6 +16,7 @@ fill 5346 72 4882 5351 72 4882 minecraft:smooth_quartz strict
 fill 5353 72 4882 5361 72 4882 minecraft:smooth_quartz strict
 fill 5363 72 4882 5368 72 4882 minecraft:smooth_quartz strict
 fill 5346 72 4883 5368 72 4883 minecraft:quartz_bricks strict
+fill 5346 73 4879 5368 73 4879 minecraft:smooth_quartz strict
 setblock 5345 74 4852 minecraft:smooth_quartz strict
 setblock 5369 74 4852 minecraft:smooth_quartz strict
 setblock 5345 74 4853 minecraft:smooth_quartz strict
@@ -66,6 +67,11 @@ setblock 5345 74 4875 minecraft:smooth_quartz strict
 setblock 5369 74 4875 minecraft:smooth_quartz strict
 setblock 5345 74 4876 minecraft:quartz_bricks strict
 setblock 5369 74 4876 minecraft:quartz_bricks strict
+fill 5346 74 4879 5351 74 4879 minecraft:quartz_bricks strict
+fill 5363 74 4879 5368 74 4879 minecraft:quartz_bricks strict
+setblock 5352 74 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5362 74 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5353 74 4879 5361 74 4879 minecraft:red_terracotta strict
 setblock 5345 75 4852 minecraft:quartz_bricks strict
 setblock 5369 75 4852 minecraft:quartz_bricks strict
 setblock 5345 75 4853 minecraft:quartz_bricks strict
@@ -108,16 +114,47 @@ setblock 5345 75 4875 minecraft:quartz_bricks strict
 setblock 5369 75 4875 minecraft:quartz_bricks strict
 setblock 5345 75 4876 minecraft:quartz_bricks strict
 setblock 5369 75 4876 minecraft:quartz_bricks strict
+setblock 5348 75 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5350 75 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5364 75 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5366 75 4878 minecraft:waxed_oxidized_cut_copper strict
+fill 5346 75 4879 5347 75 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5349 75 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5351 75 4879 5352 75 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5362 75 4879 5363 75 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5365 75 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5367 75 4879 5368 75 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5353 75 4879 5361 75 4879 minecraft:smooth_quartz strict
 setblock 5345 76 4876 minecraft:quartz_bricks strict
 setblock 5369 76 4876 minecraft:quartz_bricks strict
 fill 5352 76 4878 5354 76 4878 minecraft:smooth_quartz strict
 fill 5360 76 4878 5362 76 4878 minecraft:smooth_quartz strict
-fill 5352 76 4879 5355 76 4879 minecraft:smooth_quartz strict
-setblock 5357 76 4879 minecraft:smooth_quartz strict
-fill 5359 76 4879 5362 76 4879 minecraft:smooth_quartz strict
+setblock 5348 76 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5350 76 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5364 76 4878 minecraft:waxed_oxidized_cut_copper strict
+setblock 5366 76 4878 minecraft:waxed_oxidized_cut_copper strict
+fill 5346 76 4879 5347 76 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5349 76 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5351 76 4879 5352 76 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5362 76 4879 5363 76 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5365 76 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5367 76 4879 5368 76 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5353 76 4879 5361 76 4879 minecraft:smooth_quartz strict
+setblock 5352 76 4880 nina_mc_mod:cinema_house_sconce[color=cream,facing=south,lit=true,style=0] strict
+setblock 5362 76 4880 nina_mc_mod:cinema_house_sconce[color=cream,facing=south,lit=true,style=0] strict
 setblock 5345 77 4876 minecraft:quartz_bricks strict
 setblock 5369 77 4876 minecraft:quartz_bricks strict
+setblock 5352 77 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5362 77 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5346 77 4879 5351 77 4879 minecraft:smooth_quartz strict
+fill 5353 77 4879 5361 77 4879 minecraft:smooth_quartz strict
+fill 5363 77 4879 5368 77 4879 minecraft:smooth_quartz strict
 fill 5345 78 4876 5369 78 4876 minecraft:quartz_bricks strict
+setblock 5352 78 4879 minecraft:quartz_pillar[axis=y] strict
+setblock 5362 78 4879 minecraft:quartz_pillar[axis=y] strict
+fill 5353 78 4879 5361 78 4879 minecraft:smooth_quartz strict
+fill 5346 78 4879 5351 78 4879 minecraft:smooth_quartz_slab[type=bottom,waterlogged=false] strict
+fill 5363 78 4879 5368 78 4879 minecraft:smooth_quartz_slab[type=bottom,waterlogged=false] strict
 fill 5345 79 4852 5369 79 4852 minecraft:quartz_bricks strict
 fill 5345 79 4853 5346 79 4853 minecraft:quartz_bricks strict
 setblock 5353 79 4853 minecraft:quartz_bricks strict
@@ -275,6 +312,7 @@ fill 5354 79 4874 5360 79 4874 minecraft:smooth_quartz strict
 fill 5362 79 4874 5367 79 4874 minecraft:smooth_quartz strict
 fill 5345 79 4875 5369 79 4875 minecraft:quartz_bricks strict
 fill 5345 79 4876 5369 79 4876 minecraft:quartz_bricks strict
+fill 5352 79 4879 5362 79 4879 minecraft:waxed_oxidized_cut_copper_slab[type=bottom,waterlogged=false] strict
 setblock 5345 80 4851 minecraft:smooth_quartz strict
 setblock 5369 80 4851 minecraft:smooth_quartz strict
 fill 5346 80 4851 5368 80 4851 minecraft:waxed_oxidized_cut_copper strict
@@ -329,3 +367,4 @@ setblock 5369 80 4875 minecraft:waxed_oxidized_cut_copper strict
 setblock 5345 80 4876 minecraft:smooth_quartz strict
 setblock 5369 80 4876 minecraft:smooth_quartz strict
 fill 5346 80 4876 5368 80 4876 minecraft:waxed_oxidized_cut_copper strict
+summon minecraft:text_display 5357.5 75.72 4880.026 {Tags:["bay_bridge_cinema_crown_name"],billboard:"fixed",Rotation:[0.0f,0f],text:{text:"湾桥影院",color:"#214D46",bold:1b},background:0,alignment:"center",see_through:0b,shadow:0b,width:12f,height:4f,view_range:2.0f,transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[7.2f,7.2f,7.2f],right_rotation:[0f,0f,0f,1f]},brightness:{block:15,sky:15}}
