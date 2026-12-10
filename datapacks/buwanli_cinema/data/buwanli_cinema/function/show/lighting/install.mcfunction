@@ -1,5 +1,5 @@
-execute if block 5372 67 4875 nina_mc_mod:cinema_fluted_tile run setblock 5372 67 4875 minecraft:quartz_pillar[axis=y] strict
-execute if block 5342 67 4875 nina_mc_mod:cinema_fluted_tile run setblock 5342 67 4875 minecraft:quartz_pillar[axis=y] strict
+execute if block 5372 67 4875 nina_mc_mod:cinema_fluted_tile run setblock 5372 67 4875 minecraft:quartz_pillar[axis=y] replace
+execute if block 5342 67 4875 nina_mc_mod:cinema_fluted_tile run setblock 5342 67 4875 minecraft:quartz_pillar[axis=y] replace
 execute if block 5352 77 4856 minecraft:black_wool if block 5352 76 4856 minecraft:air run setblock 5352 76 4856 nina_mc_mod:cinema_ceiling_light[facing=north,lit=false] strict
 execute if block 5363 77 4856 minecraft:black_wool if block 5363 76 4856 minecraft:air run setblock 5363 76 4856 nina_mc_mod:cinema_ceiling_light[facing=north,lit=false] strict
 execute if block 5359 75 4877 minecraft:ochre_froglight run setblock 5359 75 4877 nina_mc_mod:cinema_ceiling_light[facing=north,lit=false] strict
