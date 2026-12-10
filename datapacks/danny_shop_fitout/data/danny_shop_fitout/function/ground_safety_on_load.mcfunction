@@ -1,0 +1,1 @@
+execute in minecraft:overworld if entity @a[x=5257,y=66,z=4877,distance=..105] unless data storage danny_shop_fitout:ground_safety {load_attempted:1b} run function danny_shop_fitout:ground_safety/apply_on_load
