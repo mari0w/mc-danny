@@ -25,10 +25,11 @@
     "pergolaWalkY": 67
   },
   "bayBridgeCinema": {
-    "min": [5350, 4851],
-    "max": [5380, 4884],
-    "entry": [5365, 64, 4884],
-    "screen": [5365, 72, 4853]
+    "min": [5342, 4851],
+    "max": [5372, 4884],
+    "entry": [5357, 64, 4884],
+    "screen": [5357, 72, 4853],
+    "bridgePlazaAccess": [5349, 64, 4888]
   },
   "communityReserveXZ": {
     "min": [
