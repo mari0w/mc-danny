@@ -6332,5 +6332,77 @@
     },
     "done": true
   },
+  "nina_mc_mod:recipes/floral/flower_vase": {
+    "criteria": {
+      "has_material": "2026-12-11 13:00:17 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/floral/plant_stand": {
+    "criteria": {
+      "has_material": "2026-12-11 13:00:17 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/floral/small_potted_plant": {
+    "criteria": {
+      "has_material": "2026-12-11 13:00:17 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/christmas_gift_box": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:25 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/name_tag": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:25 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_wool_slab": {
+    "criteria": {
+      "has_blue_wool": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_wool_stairs": {
+    "criteria": {
+      "has_blue_wool": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/baby_stroller": {
+    "criteria": {
+      "has_material": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/curtain": {
+    "criteria": {
+      "has_wool": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/dining_stool": {
+    "criteria": {
+      "has_material": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/modern_sofa": {
+    "criteria": {
+      "has_material": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/xiaobai_bed": {
+    "criteria": {
+      "has_wool": "2026-12-11 21:33:26 +0800"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }

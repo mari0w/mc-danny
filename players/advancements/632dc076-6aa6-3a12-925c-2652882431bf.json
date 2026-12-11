@@ -5807,5 +5807,83 @@
     },
     "done": true
   },
+  "nina_mc_mod:recipes/decorations/air_conditioner_outdoor_unit": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/baby_crib": {
+    "criteria": {
+      "has_white_wool": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/ceiling_fan": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/floor_air_conditioner": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/floor_fan": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/hospital_pharmacy_hatch": {
+    "criteria": {
+      "has_material": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/hospital_walker": {
+    "criteria": {
+      "has_material": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/rocking_cradle": {
+    "criteria": {
+      "has_white_wool": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/wall_air_conditioner": {
+    "criteria": {
+      "has_iron_ingot": "2026-12-11 13:06:11 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/christmas_gift_box": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:54 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/floral/flower_vase": {
+    "criteria": {
+      "has_material": "2026-12-11 20:53:37 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/floral/plant_stand": {
+    "criteria": {
+      "has_material": "2026-12-11 20:53:37 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/floral/small_potted_plant": {
+    "criteria": {
+      "has_material": "2026-12-11 20:53:37 +0800"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }

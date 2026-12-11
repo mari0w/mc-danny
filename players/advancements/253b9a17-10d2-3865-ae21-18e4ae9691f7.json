@@ -635,6 +635,7 @@
       "minecraft:sparse_jungle": "2026-12-04 22:04:26 +0800",
       "minecraft:jungle": "2026-12-04 22:04:35 +0800",
       "minecraft:river": "2026-12-04 22:04:29 +0800",
+      "minecraft:lukewarm_ocean": "2026-12-11 11:01:45 +0800",
       "minecraft:snowy_plains": "2026-12-04 21:34:20 +0800",
       "minecraft:dripstone_caves": "2026-12-04 22:07:48 +0800",
       "minecraft:savanna": "2026-12-05 22:13:49 +0800",
@@ -3534,6 +3535,24 @@
   "minecraft:recipes/decorations/black_stained_glass_pane": {
     "criteria": {
       "has_glass": "2026-12-06 20:14:45 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:46 +0800"
+    },
+    "done": true
+  },
+  "nina_mc_mod:recipes/decorations/christmas_gift_box": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:46 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_paper": "2026-12-11 20:46:46 +0800"
     },
     "done": true
   },
