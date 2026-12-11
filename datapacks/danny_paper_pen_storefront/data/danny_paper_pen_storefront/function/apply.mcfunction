@@ -1,0 +1,5 @@
+execute if function danny_paper_pen_storefront:after run return run function danny_paper_pen_storefront:complete
+execute unless function danny_paper_pen_storefront:before run return run function danny_paper_pen_storefront:conflict
+function danny_paper_pen_storefront:build
+execute unless function danny_paper_pen_storefront:after run return run function danny_paper_pen_storefront:conflict
+function danny_paper_pen_storefront:complete

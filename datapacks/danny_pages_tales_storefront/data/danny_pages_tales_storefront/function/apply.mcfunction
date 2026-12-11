@@ -1,0 +1,5 @@
+execute if function danny_pages_tales_storefront:after run return run function danny_pages_tales_storefront:complete
+execute unless function danny_pages_tales_storefront:before run return run function danny_pages_tales_storefront:conflict
+function danny_pages_tales_storefront:build
+execute unless function danny_pages_tales_storefront:after run return run function danny_pages_tales_storefront:conflict
+function danny_pages_tales_storefront:complete

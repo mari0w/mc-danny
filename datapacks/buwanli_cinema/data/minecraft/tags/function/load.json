@@ -1,1 +1,1 @@
-{"values":[{"id":"buwanli_cinema:load","required":false},"buwanli_cinema:facade/load","#buwanli_cinema:detail_start","#buwanli_cinema:auditorium_start","buwanli_cinema:plaza/load","buwanli_cinema:roof/load"]}
+{"values":[{"id":"buwanli_cinema:load","required":false},"buwanli_cinema:facade/load","#buwanli_cinema:detail_start","#buwanli_cinema:auditorium_start","buwanli_cinema:plaza/load","buwanli_cinema:roof/load","buwanli_cinema:lakefront/load","buwanli_cinema:home_walk/load","buwanli_cinema:backyard/load"]}

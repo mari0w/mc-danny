@@ -1,0 +1,3 @@
+execute if data storage danny_school_frontage:state {complete:1b} run return 0
+execute in minecraft:overworld if loaded 5168 69 4816 if loaded 5184 69 4816 if loaded 5200 69 4816 if loaded 5216 69 4816 if loaded 5232 69 4816 if loaded 5232 69 4832 if loaded 5248 69 4816 if loaded 5248 69 4832 if loaded 5264 69 4816 if loaded 5264 69 4832 if loaded 5280 69 4816 if loaded 5280 69 4832 run function danny_school_frontage:apply
+execute unless data storage danny_school_frontage:state {complete:1b} unless data storage danny_school_frontage:state {conflict:1b} run schedule function danny_school_frontage:wait 2s replace

@@ -1,0 +1,3 @@
+execute if data storage buwanli_cinema:build {lakefront:1b} run return 0
+execute in minecraft:overworld if entity @a[x=5370,y=64,z=4913,distance=..84] if loaded 5344 64 4880 if loaded 5344 64 4896 if loaded 5344 64 4912 if loaded 5344 64 4928 if loaded 5360 64 4880 if loaded 5360 64 4896 if loaded 5360 64 4912 if loaded 5360 64 4928 if loaded 5376 64 4880 if loaded 5376 64 4896 if loaded 5376 64 4912 if loaded 5376 64 4928 if loaded 5392 64 4896 if loaded 5392 64 4912 run function buwanli_cinema:lakefront/apply
+execute unless data storage buwanli_cinema:build {lakefront:1b} unless data storage buwanli_cinema:build {lakefront_conflict:1b} run schedule function buwanli_cinema:lakefront/await 3s replace
