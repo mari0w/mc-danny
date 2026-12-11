@@ -1,0 +1,1 @@
+execute in minecraft:overworld if loaded 5379 62 4842 if block 5379 62 4842 minecraft:stone_button[powered=true] if data storage danny_lantern_cavern:state {complete:1b} unless data storage danny_lantern_cavern:state {celebrating:1b} run function danny_lantern_cavern:summit
