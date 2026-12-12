@@ -11,6 +11,7 @@ from terrain import X, Z, raw, top
 from layout import D, roads, link1, link2, land
 from models import species, generate, assets
 from animate import pack, WET, TREETOP
+from groups import GROUPS
 
 models = generate()
 rng = random.Random(5361)
@@ -519,8 +520,8 @@ def enclosure(i):
             if far(x, z) and rng.random() < 0.11:
                 h = surface_y(x, z)
                 box(x, h + 1, z, x, h + rng.randint(3, 6), z, "bamboo[leaves=large,age=1,stage=1]")
-    # Two independent animation anchors with nonintersecting paths.
-    assert a["num"] == len(poses)
+    # Secondary groups are added after all original IDs have been assigned.
+    assert a["num"] == len(poses) + len(GROUPS.get(s, ()))
     for j, (x, z) in enumerate(poses):
         assert (x, z) in pts - rim, (s, x, z)
         if wet:
@@ -835,7 +836,8 @@ def facilities():
             put(x, 72, 102, "lantern")
         elif x in (180, 184, 190):
             put(x, 70, 102, light)
-    label(185.5, 70.99, 101.93, "水獭  ·  水下观察廊", 1.65, 0.35, 180)
+    otters = D[species.index("otter")]["num"]
+    label(185.5, 70.99, 101.93, f"水獭  ·  {otters} 只  ·  水下观察廊", 1.5, 0.35, 180)
     kiosk(77, 70, 182, 1)
     kiosk(17, 65, 164, 2)
     kiosk(132, 83, 105, 2)
@@ -918,6 +920,28 @@ def connect():
                 put(x, y, z, b + "[" + ",".join(sides) + "]")
 
 
+def add_groups():
+    for s, group in GROUPS.items():
+        i = species.index(s)
+        g = pads[i][0]
+        for x, z, angle, size, dist, *stand in group:
+            u, w = x + 0.5, z + 0.5
+            height = g + 1
+            if stand:
+                display("perch", u, height, w, angle, stand[0])
+                height += 1.77 * stand[0]
+            elif s == "otter":
+                height -= 0.42
+            elif s == "penguin" and dist:
+                height -= 0.61
+            elif s == "flamingo":
+                height -= 0.51
+            v = round(height, 3)
+            shadow = 0 if stand or get(x, g, z) == "water" else 0.26
+            display(s + "_0", u, v, w, angle, size, "sh_w" + str(len(anchors)), shadow)
+            anchors.append((s, X + u, v, Z + w, angle, dist))
+
+
 def make():
     # Reproducible within a persistent test process as well as from the command line.
     ed.clear()
@@ -930,6 +954,7 @@ def make():
         enclosure(i)
     landscaping()
     facilities()
+    add_groups()
     connect()
     # Cut the three-cell opening in the old Windvale hedge. Retain its adjacent lamp.
     for z in (191, 192, 193):

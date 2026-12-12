@@ -19,7 +19,11 @@ def frame(s, k, idx, dist):
     y = 0
     z = 0.285 * dist * sin(a)
     yaw = -79 * sin(a) / (0.22 + abs(sin(a)))
-    if s in WET:
+    if s == "penguin" and dist == 0:
+        # The dry ledge has no water below the birds. Keep their feet on the snow.
+        yaw = 25 * sin(a)
+        f = 2 if rest else 0
+    elif s in WET:
         y = (0.20 if s == "hippo" else 0.48) * sin(2 * a)
         if s == "otter":
             y = -0.95 + 0.96 * sin(2 * a)

@@ -122,7 +122,7 @@ for key, ent in after.items():
         zoo.append(ent)
     else:
         added.append(ent)
-assert len(zoo) == (78 if with_zoo else 0)
+assert len(zoo) == (107 if with_zoo else 0)
 assert len(added) == 4 and all("starry_baby" in e["Tags"][1][1] for e in added)
 assert sorted(e["Rotation"][1][1][0] % 360 for e in added) == [90, 180, 212, 270]
 assert all(abs(e["Pos"][1][1][2] - Z) <= 12 for e in added)

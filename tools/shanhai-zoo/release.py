@@ -4,6 +4,7 @@ Never write into the source repository or the running staging world.
 
 from terrain import nbt, repo, base
 from encode_nbt import write
+from layout import D
 from pathlib import Path
 import sys, zlib, json, struct, math, subprocess, gzip, shutil, collections
 import functools
@@ -271,7 +272,9 @@ for rz in [8, 9]:
             current["Entities"][1][1].append(ent)
         updated[index] = current
     makefile("entities", {i: encode(d) for i, d in updated.items()})
-assert len(names) == expected and sorted(animals) == sorted("sh_w" + str(i) for i in range(55))
+assert len(names) == expected and sorted(animals) == sorted(
+    "sh_w" + str(i) for i in range(sum(a["num"] for a in D))
+)
 level = nbt.read(gzip.decompress(orig("level.dat")))[1]
 level["Data"][1]["DataPacks"][1]["Enabled"][1][1].append("file/Shanhai-Data.zip")
 putdat(dst / "level.dat", level)

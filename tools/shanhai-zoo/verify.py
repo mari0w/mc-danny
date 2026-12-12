@@ -2,12 +2,12 @@
 
 import sys, io, subprocess, math, json, zlib, gzip, tempfile
 from pathlib import Path
-from collections import defaultdict
+from collections import Counter, defaultdict
 from zipfile import ZipFile
 import build as b
 from terrain import repo, base, nbt
 from animate import STEPS, frame
-from check import walk
+from check import walk, sight
 from models import assets, species
 
 target = Path(sys.argv[1]) if len(sys.argv) > 1 else repo
@@ -69,7 +69,7 @@ def packcheck():
                 assert z.read(k) == expect.read(k)
             for j in range(STEPS):
                 active = z.read(f"data/shanhai/function/active/{j}.mcfunction").decode()
-                assert active.count("run data merge entity @s") == 55
+                assert active.count("run data merge entity @s") == len(b.anchors)
                 assert all("if entity @a[distance=..58]" in l for l in active.splitlines())
             assert not any(
                 v in z.read(k)
@@ -146,19 +146,77 @@ def regioncheck(records):
         for e, tags in displays.values()
         if "sh_animal" in tags
     }
-    assert len(animals) == 55
+    assert len(animals) == len(b.anchors) == sum(p["num"] for p in b.D)
+    labels = Counter(ent["text"][1]["text"][1] for ent, tags in displays.values() if "sh_sign" in tags)
+    for s, pen in zip(species, b.D):
+        label = f'{pen["name"]}  ·  {pen["num"]} 只'
+        if s == "otter":
+            label += "  ·  水下观察廊"
+        assert labels[label] == 1, label
+    perches = {
+        tuple(e["Pos"][1][1]): e["transformation"][1]["scale"][1][1][1]
+        for e, _ in displays.values()
+        if e["id"][1] == "minecraft:item_display"
+        and e["item"][1]["components"][1]["minecraft:item_model"][1] == "shanhai:perch"
+    }
+    assert len(perches) == sum(p["num"] for s, p in zip(species, b.D) if s in ("parrot", "toucan"))
     for i, (s, x, y, z, angle, d) in enumerate(b.anchors):
         ent = animals["sh_w" + str(i)]
         assert math.dist(ent["Pos"][1][1], (x, y, z)) < 0.01
         assert ent["item"][1]["components"][1]["minecraft:item_model"][1].startswith("shanhai:" + s + "_")
+        if s in ("parrot", "toucan"):
+            floor = b.pads[species.index(s)][0] + 1
+            assert abs(floor + 1.77 * perches[x, floor, z] / b.models["perch"].scale - y) < 0.001
         for j in range(STEPS):
             u, v, w, *_ = frame(s, j, i, d)
+            if s == "penguin" and d == 0:
+                assert (u, v, w) == (0, 0, 0)
             for k in (-1, 1):
                 a = math.radians(k * angle)
                 xx = int(x - b.X + u * math.cos(a) + w * math.sin(a))
                 zz = int(z - b.Z + w * math.cos(a) - u * math.sin(a))
                 assert b.masks[species.index(s)][xx, zz], (s, xx, zz)
-    print("Checked", diff, "blocks and", len(displays), "displays including 55 animals.")
+    group_clearance()
+    print("Checked", diff, "blocks and", len(displays), "displays including", len(animals), "animals.")
+
+
+def group_clearance():
+    # Maximum horizontal motion of each anchor, even if adjacent groups pause at different times.
+    def travel(i):
+        s, *_, d = b.anchors[i]
+        return max(math.hypot(u, w) for u, _, w, *_ in (frame(s, k, i, d) for k in range(STEPS)))
+
+    initial = sum(len(poses) for _, poses in b.pads)
+    clear = {"air", "short_grass", "light", "dandelion", "oxeye_daisy"}
+    for i in range(initial, len(b.anchors)):
+        a = b.anchors[i]
+        s, x, y, z, angle, dist = a
+        cx, cz = x - b.X, z - b.Z
+        g = b.pads[species.index(s)][0]
+        water = s in ("otter", "flamingo") or (s == "penguin" and dist > 0)
+        assert any(math.dist(p, (cx, cz)) < 29 and not sight(a, p) for p in b.paths), (s, i)
+        for j, (other, u, _, w, *_) in enumerate(b.anchors[:i]):
+            if s == other:
+                assert math.hypot(x - u, z - w) > travel(i) + travel(j) + 1.65, (s, i, j)
+        # Sample the space around the moving body, including both signs of the display rotation.
+        radius = {"penguin": 0.39, "otter": 1, "capybara": 0.86}.get(s, 0.75)
+        for k in range(STEPS):
+            u, _, w, *_ = frame(s, k, i, dist)
+            for yaw in (angle, -angle, 180 + angle, 180 - angle):
+                t = math.radians(yaw)
+                x0 = cx + u * math.cos(t) + w * math.sin(t)
+                z0 = cz + w * math.cos(t) - u * math.sin(t)
+                for j in range(16):
+                    xx = int(x0 + radius * math.cos(j * math.pi / 8))
+                    zz = int(z0 + radius * math.sin(j * math.pi / 8))
+                    assert b.masks[species.index(s)][xx, zz]
+                    floor = b.get(xx, g, zz)
+                    if water:
+                        assert floor == "water", (s, xx, zz)
+                    else:
+                        assert floor in {"grass_block", "sand", "coarse_dirt", "moss_block", "snow_block"}
+                    for h in range(g + 1, max(g + 3, math.ceil(y + 1.5))):
+                        assert b.get(xx, h, zz).split("[")[0] in clear, (s, xx, h, zz)
 
 
 if __name__ == "__main__":
