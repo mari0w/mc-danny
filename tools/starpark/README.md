@@ -1,5 +1,7 @@
 # Starpark runtime · Java 26.3
 
+For new rides and visual changes, follow the [modeling and in-game review guide](../../city-planning/visual-quality.md).
+
 Use Python 3.10 or newer. The local Starpark release ZIP supplies the private site, installation checks, construction commands and anchor positions. Keep world data and generated ZIPs outside version control.
 
 Run these commands from this directory.
