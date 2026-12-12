@@ -23,7 +23,10 @@ parser.add_argument("--mods", type=Path, help="Folder containing Fabric-API.jar 
 parser.add_argument(
     "--check-beds", action="store_true", help="Also check the 14 old hospital records in the restored base"
 )
+parser.add_argument("--westlight", action="store_true", help="Test the west layout with the Westlight add-on")
 args = parser.parse_args()
+if args.westlight and args.check_beds:
+    parser.error("--check-beds requires the east layout")
 mods = args.mods or args.world.parents[1] / "mods"
 runtime = args.runtime.resolve()
 fabric = json.loads((runtime / "metadata/fabric-26.3-0.20.1.json").read_text())
@@ -51,8 +54,11 @@ with tempfile.TemporaryDirectory(prefix="eastbay-check-") as tmp:
     def run(*command):
         subprocess.run(command, cwd=folder, check=True)
 
-    for name in ("Launch.java", "Check.java", "Models.java", "rides.txt"):
+    checks = here.parent / "westlight" if args.westlight else here
+    for name in ("Launch.java", "Models.java"):
         shutil.copyfile(here / name, folder / name)
+    for name in ("Check.java", "rides.txt"):
+        shutil.copyfile(checks / name, folder / name)
     for name in ("mods", "lib", "classes"):
         (folder / name).mkdir()
     for mod in ("Nina.jar", "Fabric-API.jar"):
@@ -62,11 +68,17 @@ with tempfile.TemporaryDirectory(prefix="eastbay-check-") as tmp:
         extract(bundle, "libraries", folder / "lib")
     client_cp = os.pathsep.join([".", str(runtime / "versions/26.3/26.3.jar"), "lib/*"])
     run("javac", "-cp", client_cp, "Models.java")
-    run("java", "-cp", client_cp, "Models", str(args.world.resolve() / "resourcepacks/resources.zip"))
+    namespace = "westlight" if args.westlight else "eastbay"
+    run("java", "-cp", client_cp, "Models", str(args.world.resolve() / "resourcepacks/resources.zip"), namespace)
     cp = os.pathsep.join([".", "lib/*", server, *jars])
     run("javac", "-cp", cp, "Launch.java")
     run("javac", "-cp", cp, "-d", "classes", "Check.java")
-    assemble(args.world, folder / "testgame")
+    if args.westlight:
+        from westlight.fixture import prepare
+
+        prepare(args.world, folder)
+    else:
+        assemble(args.world, folder / "testgame")
     (folder / "testgame/EASTBAY_TEST_ONLY").touch()
     run(
         "java",

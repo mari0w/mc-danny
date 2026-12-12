@@ -5,11 +5,12 @@ import net.minecraft.client.resources.model.cuboid.UnbakedCuboidGeometry;
 
 public class Models {
     public static void main(String[] args) throws Exception {
+        String namespace = args.length > 1 ? args[1] : "eastbay";
         int models = 0, elements = 0;
         try (var zip = new ZipFile(args[0])) {
             for (var entry : zip.stream().toList()) {
                 String name = entry.getName();
-                if (!name.startsWith("assets/eastbay/models/item/")) continue;
+                if (!name.startsWith("assets/" + namespace + "/models/item/")) continue;
                 try (var reader = new InputStreamReader(zip.getInputStream(entry))) {
                     var model = CuboidModel.fromStream(reader);
                     var parts = ((UnbakedCuboidGeometry)model.geometry()).elements();
