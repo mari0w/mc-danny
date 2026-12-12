@@ -32,6 +32,17 @@ def portal(p,q,yaw,name):
     text(x,y+2.16,z,name,1.45,None,.45)
     portals.append((p,q,yaw))
 def region(x,y,z):return tuple(int(k)for k in world(x,y,z))
+def trailing_seat(ride):
+    """Keep the second car behind the first even as speed changes."""
+    points = ride['frames']
+    lengths = np.linalg.norm(np.diff([p[:3] for p in points + points[:1]], axis=0), axis=1)
+    arc = np.r_[0, np.cumsum(lengths)]
+    desired = (arc[:-1] - ride['spacing']) % arc[-1]
+    coords = np.array(points + points[:1], float)
+    coords[:, 3] = np.degrees(np.unwrap(np.radians(coords[:, 3])))
+    return np.column_stack([np.interp(desired, arc, axis) for axis in coords.T]).tolist()
+
+
 def makepack(out):
     files={}
     def emit(k,lines):
@@ -45,6 +56,10 @@ def makepack(out):
     ret=['ride @s dismount']
     near=[];idle=[]
     shows.install(emit,load,near,run)
+    import hosts
+    hosts.install(emit,load,near,run)
+    import festival
+    festival.install(emit,load,near,run)
     load.append('scoreboard objectives add ebPark trigger')
     run.extend([
         'execute as @a[scores={ebPark=1..}] at @s if dimension minecraft:overworld unless score @s ebRide matches 1.. run function eastbay:bus',
@@ -57,6 +72,7 @@ def makepack(out):
         'execute if entity @s[x=6272,y=0,z=3840,dx=1279,dy=259,dz=1151] if score @s ebPark matches 2 run return run function eastbay:home',
         'execute if score @s ebPark matches 1 run function eastbay:enter'])
     emit('board',[
+        'tellraw @s {"text":"输入 /trigger ebGuide 查看集章进度、向导位置和演出地点","color":"aqua"}',
         'title @s actionbar {"text":"金砖乘坐 · 绿砖换场 · 紫晶开场 · 潜行下车","color":"yellow"}',
         'playsound minecraft:block.note_block.chime player @s ~ ~ ~ 0.45 1.25'])
     for i,(p,q,yaw) in enumerate(portals):
@@ -73,13 +89,19 @@ def makepack(out):
         run.append(f'execute if score {idx} matches 0.. positioned {pad} run function eastbay:{k}/step')
         near.append(f'execute if score {idx} matches -1 positioned {pad} if entity @a[distance=..1.52,gamemode=!spectator] if block ~ ~-1 ~ gold_block run function eastbay:{k}/ready')
         emit(k+'/ready',[f'scoreboard players set {idx} 0',f'title @a[distance=..6] actionbar {{"text":"{name}   ·   1.5 秒后出发","color":"yellow"}}',f'playsound minecraft:block.note_block.chime player @a[distance=..6] ~ ~ ~ 0.55 1.1'])
-        start=[f'kill {sel}']
+        # One selector per seat. A multi-target execute resolves every branch
+        # before the first summon, so it cannot reserve a seat atomically.
+        start=[f'kill {sel}', 'tag @a[distance=..1.54] remove ebDispatch',
+               'execute as @a[distance=..1.54,gamemode=!spectator] unless score @s ebRide matches 1.. unless data entity @s RootVehicle run tag @s add ebDispatch']
+        if 'second' not in r:
+            r['second']=trailing_seat(r)
         for j in range(2):
-            start.append(f'execute as @a[distance=..1.54,gamemode=!spectator,sort=nearest,limit=2] unless score @s ebRide matches 1.. unless entity @e[tag={veh}_{j},limit=1] unless data entity @s RootVehicle run function eastbay:{k}/ride{j}')
+            start.append(f'execute as @a[distance=..1.54,tag=ebDispatch,sort=nearest,limit=1] run function eastbay:{k}/ride{j}')
             obj='{Tags:["eb_vehicle","'+veh+'","'+veh+'_'+str(j)+'"],item:{id:"minecraft:paper",count:1,components:{"minecraft:item_model":"eastbay:'+model+'"}},Invulnerable:1b,item_display:"none",teleport_duration:2,transformation:{scale:['+','.join([str(sc)+'f']*3)+'],translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}'
             a=(r.get('second',r['frames']) if j else r['frames'])[0]
             tag=f'@e[type=item_display,tag={veh}_{j},limit=1,sort=nearest,distance=..180]'
-            emit(k+f'/ride{j}',[f'summon item_display {xyz(*a[:3])} '+obj,f'execute store success score @s ebPass run ride @s mount {tag}',f'execute if score @s ebPass matches 1 run scoreboard players set @s ebRide {i}',f'execute unless score @s ebPass matches 1 run kill {tag}'])
+            emit(k+f'/ride{j}',['tag @s remove ebDispatch',f'summon item_display {xyz(*a[:3])} '+obj,f'execute store success score @s ebPass run ride @s mount {tag}',f'execute if score @s ebPass matches 1 run scoreboard players set @s ebRide {i}',f'execute unless score @s ebPass matches 1 run kill {tag}'])
+        start.append('tag @a[distance=..1.54,tag=ebDispatch] remove ebDispatch')
         emit(k+'/start',start)
         end=[f'execute as {riders} at @s run function eastbay:return',f'kill {sel}',f'scoreboard players set {idx} -1']
         for tag,ff in r.get('fleet',{}).items():
@@ -93,12 +115,10 @@ def makepack(out):
            f'execute if score {idx} matches 15.. run function eastbay:{k}/to with storage eastbay:motion']
         emit(k+'/step',steps)
         emit(k+'/to',[f'$function eastbay:{k}/f$(t)'])
-        total=sum(math.dist(a[:3],b[:3])for a,b in zip(r['frames'],r['frames'][1:]))
-        gap=max(5,round(n*r['spacing']/max(1,total)))
         for j,(x,y,z,yaw) in enumerate(r['frames']):
             commands=[]
             for b in range(2):
-                x1,y1,z1,yaw1=r['second'][j] if b and 'second' in r else r['frames'][(j-b*gap)%n]
+                x1,y1,z1,yaw1=r['second' if b else 'frames'][j]
                 commands.append(f'tp @e[tag={veh}_{b},type=item_display,limit=1] {xyz(x1,y1,z1)} {round(yaw1+180,2)} 0')
             for tag,ff in r.get('fleet',{}).items():
                 a,h,c,d=ff[j]
@@ -107,8 +127,8 @@ def makepack(out):
             if k not in ('rex','buzz') and 'fleet' not in r:
                 # Follow the direction change, preserve the rider's own look offsets.
                 for b in range(2):
-                    a0=r['frames'][(j-b*gap)%n]
-                    a1=r['frames'][(j-b*gap-1)%n]
+                    a0=r['second' if b else 'frames'][j]
+                    a1=r['second' if b else 'frames'][j-1]
                     turn=round((a0[3]-a1[3]+180)%360-180,2)
                     if abs(turn)<.1 and j:continue
                     angle=str(a0[3])+' 6' if not j else '~'+str(turn)+' ~'

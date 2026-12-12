@@ -1,5 +1,8 @@
 from attractions import *
-from rides import portals
+from rides import portals, trailing_seat
+from services import SITES
+from hosts import HOSTS
+from festival import STARS
 from scipy.ndimage import label
 
 def verify():
@@ -21,15 +24,26 @@ def verify():
         x,y,z=r['pad']
         v=main if y==0 else b[z+north,x+west]
         for p in [r['pad'],r['out'],(x,y,z+3)]:check(k,p,v)
+        if get(x,y-1,z)!=gold:problems.append((k,'pad covered',get(x,y-1,z)))
         seen=[]
-        for a,h,c,yaw in r['frames']:
+        if 'second' not in r:r['second']=trailing_seat(r)
+        assert min(math.dist(p[:3],q[:3]) for p,q in zip(r['frames'],r['second'])) > 1.55,k
+        for a,h,c,yaw in list(r['frames'])+list(r['second']):
             for u in {math.floor(a+.2),math.floor(a+.8)}:
                 for t in {math.floor(c+.2),math.floor(c+.8)}:
                     for i in range(math.floor(h+.08),math.floor(h+1.43)+1):
                         material=get(u,i,t)
                         if material not in free:seen.append((u,i,t,material))
         if seen:problems.append((k,len(seen),seen[:3]))
+    for n,x,z,_,_ in SITES:
+        check(n,(x,0,z+5))
+        if n!='Restrooms':check(n,(x,0,z+1))
+        else:assert 'door' in get(x,0,z+4)
+    for k,_,_,x,z,_ in HOSTS:check(k,(x,0,z+1))
+    for x,z in STARS:check('maze',(x,0,z))
+    check('parade',(-270,0,205))
     for p,q,_ in portals:
+        assert get(p[0],p[1]-1,p[2])=='emerald_block',p
         for x,y,z in (p,q):
             if y==0:check('portal',(x,y,z))
             else:

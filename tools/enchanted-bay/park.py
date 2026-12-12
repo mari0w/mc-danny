@@ -116,8 +116,8 @@ def clockgate():
     box(0,21,368,0,23,368,gold);box(1,22,368,3,23,368,'red_wool')
     for z,yaw in [(376.35,0),(359.65,180)]:
         display('clock',0,14.46,z,yaw,1.42)
-    text(0,8.2,376.6,'上海迪士尼乐园',3.85,0,1.7)
-    text(0,8.2,359.4,'小布湾   ·   湖畔出口',3,180,1.3)
+    text(0,8.2,376.6,'SHANGHAI DISNEYLAND',2.8,0,1.7)
+    text(0,8.2,359.4,'LAKE EXIT',3,180,1.3)
     for i in range(-5,6,2):place(i,6,368,lan)
     for i in [-1,1]:
         for j in range(5):flower(i*(13+8*j),395,3)
@@ -129,9 +129,10 @@ def clockgate():
         box(-90+i,5+i,467+i,-70-i,5+i,477-i,teal)
     for x in [-89,-71]:
         for z in [468,476]:box(x,0,z,x,4,z,wood)
-    text(-80,3.5,477.6,'小布湾  ·  乐园站',2,0)
+    text(-80,3.5,477.6,'EAST BAY STATION',2,0)
 def shops():
-    cafes=['面包工坊','鲜花礼品屋','甜筒小站','钟表行','百货廊','茶点屋','行李寄存','摄影馆','糖果店','旅行商店','老唱片行','湖畔餐室']
+    cafes=['Flour & Butter','Petal Post','Gelato','Clockworks','Arcade','Tea Room',
+           'Lockers','Photo Studio','Candy House','Travel Goods','Records','Lake Dining']
     for j in (-1,1):
         for n in range(6):
             k=n+(6 if j==1 else 0);z=244+n*18;x=j*26
@@ -153,6 +154,10 @@ def shops():
                 yy=t//2
                 box(x+j*7,yy,z-5+t,x+j*9,yy,z-5+t,'spruce_slab' if t%2==0 else plank)
             box(x+j*7,4,z-2,x+j*9,4,z+2,air)
+            box(x+j*6,5,z-3,x+j*6,6,z+3,'glass')
+            box(x+j*7,5,z-3,x+j*9,6,z-3,'glass')
+            # No head-height blocks at the staircase entry.
+            box(x+j*7,2,z-5,x+j*9,3,z-3,air)
             for u in [-1,1]:
                 for v in [-5,0,5]:
                     for y in [1,6]:
@@ -170,14 +175,14 @@ def shops():
             for a in [-1,1]:
                 box(x+3*j,0,z+a*3,x+3*j,0,z+a*6,'smooth_quartz')
                 box(x+5*j,0,z+a*3,x+5*j,2,z+a*6,'bookshelf' if n%2 else 'chiseled_sandstone')
-                if n%2==0:display('pastry',x+3*j,.94,z+a*4.4,90)
+                if k==0:display('pastry',x+3*j,.94,z+a*4.4,90)
                 if n%2:table(x-4*j,z+a*4)
                 else:box(x-6*j,0,z+a*6,x-3*j,0,z+a*6,'red_carpet')
                 table(x-2*j,z+a*5,5)
                 place(x-j*10,4,z+a*4,lan)
-            display('clock',x-11.1*j,h+1.25,z,90*j,.63)
+            display(['shell_medallion','clock','rose'][n%3],x-11.12*j,h+.39,z,90*j,.57)
             text(x-11.68*j,4.75,z,cafes[k],1.85,90*j,.82)
-            text(x-10*j,1.04,z-2,cafes[k],.81,90*j,.26)
+            display('arcade_arch',x-10.62*j,0,z,90*j,.89)
             if n%2==0:tree(j*12,z+8,1)
             display('lantern',10*j,0,z-5)
             display('bench',11*j,0,z+4,90*j)
@@ -217,7 +222,11 @@ def palace():
         for z in [-10,-3,3]:place(18*s,15,z,lan)
         for t in range(16):
             box(17*s,t//2,6-t,19*s,t//2,6-t,'smooth_quartz_slab' if t%2==0 else quartz)
-        box(16*s,8,-9,16*s,8,6,'glass')
+        box(16*s,8,-9,16*s,9,6,'glass')
+        box(20*s,8,-9,20*s,9,6,'glass')
+        box(16*s,8,7,20*s,9,7,'glass')
+        # Leave the approach to the upper landing free of tower masonry.
+        box(15*s,8,-12,19*s,11,-10,air)
         for y in [0,8]:
             for z in [-6,0,6]:
                 table(12*s,z,y)
@@ -237,7 +246,7 @@ def palace():
         for z in range(-12,13,4):
             for x in [-4,0,4]:place(x,h+7,z,lan)
         for i in [-1,1]:box(i*3,-1,-30,i*3,-1,30,gold)
-    text(0,5.48,16.7,'奇幻童话城堡',2.65,0,1.5)
+    text(0,5.48,16.7,'STORYBOOK CASTLE',1.75,0,1.5)
     for j in [-1,1]:
         text(j*15,2.6,7,'二层观景廊 ↑',1.25)
         for i in range(5):display('lantern',j*5,0,19+i*6)
@@ -269,11 +278,8 @@ def gardens():
             display('bench',j*18,0,109+12*i,j*90)
         for z in [82,96,117,146,168,205,218]:display('lantern',j*10,0,z)
         for z in [80,198]:flower(j*28,z,5)
-    for i in range(12):
-        a=i*pi/6;x=round(53+13*cos(a));z=round(140+13*sin(a))
-        disc(x,z,0,2,leaves);place(x,1,z,'flowering_azalea')
-        text(x,1.75,z,'子丑寅卯辰巳午未申酉戌亥'[i],1.2,None,.22)
-    disc(53,140,0,1,quartz);display('compass',53,2,140)
+    import zodiac
+    zodiac.build()
     for j in [-1,1]:
         for z in range(30,80,5):place(j*6,-1,z,lan)
     text(0,3,218,'← 明日世界     城堡 ↑     宝藏湾 →',1.9)

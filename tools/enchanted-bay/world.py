@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image,ImageDraw
 here=Path(__file__).resolve().parent
 repo=here.parents[1]
-sys.path[:0]=[str(here.parent/"golden-terraces"),str(here.parent/"shanhai-zoo")]
+sys.path[:0]=[str(here),str(here.parent/"golden-terraces"),str(here.parent/"shanhai-zoo")]
 import nbt,encode_nbt,art
 from math import sin,cos,pi,hypot,atan2,sqrt,degrees
 from zipfile import ZipFile,ZIP_DEFLATED,ZipInfo
@@ -83,12 +83,20 @@ def section(a,y):
     return {'Y':(1,y),'biomes':(10,{'palette':(9,(8,['minecraft:plains']))}),'block_states':(10,st)}
 bottom=np.full((16,16,16),ID('deepslate'),dtype=np.uint16);bottom[0]=ID('bedrock')
 fixed={y:section(bottom if y==-4 else 'deepslate' if y<0 else 'stone' if y==0 else air,y) for y in range(-4,20)}
-def terrain_chunk(cx,cz):
+def terrain_chunk(cx,cz,special):
     x=cx*16-X+west;z=cz*16-Z+north
     sl=A[:,z:z+16,x:x+16]
     sections=[section(sl[16*y-16:16*y],y)if 1<=y<=9 else fixed[y] for y in range(-4,20)]
     d=dict(DataVersion=(3,5023),Status=(8,'minecraft:full'),xPos=(3,cx),yPos=(3,-4),zPos=(3,cz),isLightOn=(1,0),InhabitedTime=(4,0),LastUpdate=(4,0),sections=(9,(10,sections)),structures=(10,{'References':(10,{}),'starts':(10,{})}))
-    for k in ('fluid_ticks','block_ticks','block_entities'):d[k]=(9,(0,[]))
+    for k in ('fluid_ticks','block_ticks'):d[k]=(9,(0,[]))
+    records=[]
+    for idx in sorted(special.intersection(np.unique(sl))):
+        kind=bare(palette[idx]).split(':')[1]
+        for y,j,i in np.argwhere(sl==idx):
+            record=dict(id=(8,'minecraft:'+kind),x=(3,cx*16+int(i)),y=(3,int(y)+16),z=(3,cz*16+int(j)))
+            if kind=='barrel':record['Items']=(9,(10,[]))
+            records.append(record)
+    d['block_entities']=(9,(10,records))
     return d
 def save(dst):
     out=dst/'dimensions/minecraft/overworld'
@@ -100,8 +108,10 @@ def save(dst):
         sectors=(len(block)+4100)//4096
         buf[off:off+4]=struct.pack('>I',(len(buf)//4096)*256+sectors)
         buf.extend((struct.pack('>IB',len(block)+1,2)+block).ljust(4096*sectors,b'\0'))
+    special={i for i,k in enumerate(palette) if bare(k) in
+             ('minecraft:barrel','minecraft:jukebox')}
     for cx in range(392,472):
-        for cz in range(240,312):chunk('region',cx,cz,terrain_chunk(cx,cz))
+        for cz in range(240,312):chunk('region',cx,cz,terrain_chunk(cx,cz,special))
     for (cx,cz),items in entities.items():
         chunk('entities',cx,cz,dict(DataVersion=(3,5023),Position=(11,[cx,cz]),Entities=(9,(10,items))))
     for k,b in data.items():

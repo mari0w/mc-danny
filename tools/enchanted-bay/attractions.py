@@ -25,8 +25,7 @@ def lobby(x,z,title,w=14,d=11,h=10,c='yellow_terracotta',trim=teal,mode='food'):
             if mode=='stage':
                 box(x+4*s,0,z+j,x+(w-3)*s,0,z+j,'crimson_stairs[facing=south]')
             if mode=='queue':
-                box(x+5*s,0,z+j,x+(w-3)*s,0,z+j,'smooth_sandstone_slab')
-                box(x+5*s,0,z+j,x+(w-3)*s,0,z+j,'glass')
+                box(x+5*s,0,z+j,x+(w-3)*s,0,z+j,'tinted_glass')
     for i in range(x-w+3,x+w-2,5):
         for j in range(z-d+3,z+d-2,5):place(i,h,z+(j-z),lan)
     box(x-1,-1,z-d,x+1,-1,z+d,'red_concrete')
@@ -37,8 +36,14 @@ def lobby(x,z,title,w=14,d=11,h=10,c='yellow_terracotta',trim=teal,mode='food'):
         box(x-8,2,z-d+1,x+8,h-1,z-d+1,'blue_concrete')
         for i in (-9,9):box(x+i-1,1,z-d+2,x+i+1,h-1,z-d+2,'red_wool')
         display('crown',x,6,z-d+2,0,1)
-        text(x,2.2,z-d+5,'星光剧场',1.7,0)
-    text(x,5.69,z+d+1.62,title,2.5,0,1.2)
+        text(x,8.77,z-d+1.58,'STARLIGHT',1.7,0)
+    names = ['Metro Chase','Sunken Treasure','Soaring','Sky Voyage','Honey Woods','Star Patrol',
+             'Heroes Hall','Moon Terrace','Starlight Hall','Digital Challenge','Toy Box','Forest Theatre',
+             'Central Station','City Live','El Teatro','Lake Theatre','Lakeside Village','Lake Dining','Coffee House','Garden Tea']
+    titles = [i[1] for i in indoor]+['英雄展览馆','漫月食府','星空会客厅','创界数字挑战','积木玩具屋',
+             '林间剧场','动物城中央车站','新城生活秀','凡迭戈剧院','湖畔大剧院','湖畔小镇','湖畔餐厅','咖啡馆','花园茶会']
+    title=dict(zip(titles,names))[title]
+    text(x,5.69,z+d+1.62,title,2.18,0,1.2)
     text(x,4.39,z-d-1.64,title,1.9,180,.9)
     if mode!='stage':display('compass',x,h+1.3,z+d+1,0,1.25)
 def spinner(k,title,model,x,z,r,n,cycles,amp,canopy=False):
@@ -55,7 +60,11 @@ def spinner(k,title,model,x,z,r,n,cycles,amp,canopy=False):
     else:
         disc(x,z,0,1.5,teal,h=5)
         for h,c in [(1,lan),(3,gold),(5,quartz)]:disc(x,z,h,2.4,c)
-        display('shell',x,3.4,z,0,.85)
+        if k=='jet':
+            disc(x,z,0,1.03,'light_gray_concrete',h=8)
+            display('orbital_hub',x,0,z,dist=2.2)
+        else:
+            display('shell',x,3.4,z,0,.85)
     points=[]
     for j in range(n):
         t=j/n;a=2*pi*cycles*(t-sin(2*pi*t)/(2*pi))
@@ -65,6 +74,9 @@ def spinner(k,title,model,x,z,r,n,cycles,amp,canopy=False):
         y=(1.14 if canopy else .66)+amp*(1-cos(4*a))*.5
         points.append((x+x1,y,z+z1))
     route(k,title,model,(x,0,z+size-1),(x+4,0,z+size-1),points,'block.note_block.flute',3.9)
+    if k in ('sky','jet'):
+        rides[k]['frames']=[(u,h,v,round(degrees(atan2(u-x,v-z)) * -1 - 90,3))
+                            for u,h,v,_ in rides[k]['frames']]
     # Stationary display until a ride dispatches.
     count=8 if canopy else 6
     fleet=rides[k]['fleet']={}
@@ -107,10 +119,10 @@ def coaster(k,name,x,z,model,off,n,color):
         place(x0+4*i,4,z0,lan)
 def outside():
     spinner('carousel','幻想曲旋转木马','pony',41,184,5.8,246,2,.29,True)
-    spinner('sky','云朵飞行','plane',-60,96,9,230,2,3.6)
-    spinner('jet','喷气背包飞行器','glider',-216,97,12,270,3,6)
+    spinner('sky','云朵飞行','jade_airship',-60,96,9,230,2,3.6)
+    spinner('jet','喷气背包飞行器','jetpack',-216,97,12,270,3,6)
     spinner('roundup','牛仔嘉年华','cab',-149,-191,7,210,2,.22)
-    spinner('spring','弹簧环车','train',-178,-170,7,198,3,.82)
+    spinner('spring','弹簧环车','spring_car',-178,-170,7,198,3,.82)
     spinner('cups','旋转蜜罐','cup',71,-200,9,218,2,.16)
     prepare(-208,-199,16,14,cream)
     shuttle=[]
@@ -122,6 +134,10 @@ def outside():
         box(-208+x,-1,-200,-208+x,h-1,-198,'yellow_concrete')
         place(-208+x,h-1,-199,'red_concrete')
     route('rex','冲天赛车','cab',(-208,0,-194),(-203,0,-194),shuttle,'block.note_block.bell',4.4)
+    # Parallel lanes keep the two cars apart at reversals.
+    first=rides['rex']['frames']
+    rides['rex']['second']=[(a,h,c+.92,d) for a,h,c,d in first]
+    rides['rex']['frames']=[(a,h,c-.92,d) for a,h,c,d in first]
     prepare(-359,-113,67,48,'light_gray_concrete')
     coaster('tron','创极速光轮',-359,-113,'bike',[(0,1.42,28),(32,1.52,25),(55,6,14),(54,15,-12),(27,18,-27),(-3,9,-19),(-24,4,-29),(-55,5,-17),(-54,12,4),(-31,6,19),(-17,1.65,24)],248,'cyan_concrete')
     # Sweeping canopy ribs over the launch curve.
@@ -174,16 +190,16 @@ def outside():
     for i in range(18):
         h=8-i//2
         box(341+i,0,263,341+i,h,265,plank)
-    text(292,2.4,264,'探索营  ·  吊桥',1.55)
+    text(292,2.4,264,'CAMP BRIDGE',1.55)
 
 
 # Underground soundstages. Each doorway has its own two-way transfer.
 indoor=[
- ('hot','热力追踪',225,-222,'cab','cyan_terracotta','red_terracotta','block.note_block.bit',318),
- ('pirates','沉落宝藏之战',387,-12,'boat','dark_prismarine','sandstone','ambient.underwater.enter',440),
+ ('hot','热力追踪',225,-222,'patrol','cyan_terracotta','red_terracotta','block.note_block.bit',318),
+ ('pirates','沉落宝藏之战',387,-12,'galleon','dark_prismarine','sandstone','ambient.underwater.enter',440),
  ('soar','翱翔·飞越地平线',391,398,'glider','light_blue_concrete','cut_sandstone','block.note_block.chime',393),
  ('pan','天空奇航',-63,-228,'boat','blue_concrete','white_terracotta','block.note_block.harp',348),
- ('pooh','百亩林历险',125,-258,'cup','lime_terracotta','yellow_terracotta','block.note_block.flute',360),
+ ('pooh','百亩林历险',125,-258,'honey_pot','lime_terracotta','yellow_terracotta','block.note_block.flute',360),
  ('buzz','星际光能挑战',-330,86,'pod','black_concrete','light_gray_concrete','block.note_block.pling',310)]
 def citytower(x,y,z,w,h,c):
     box(x-w,y,z-w,x+w,y+h-1,z+w,c)
@@ -244,7 +260,7 @@ def darkrides():
                     for b in (-15,14):
                         for h in range(3):place(x+a,y+4+h,z+b,['lime_concrete','yellow_concrete','red_concrete'][h])
                 for j in range(6):
-                    text(x-21+j*8,y+5,z-22,['车站','霓虹广场','雨林路','中央街','冰川镇','出口'][j],1.3)
+                    text(x-21+j*8,y+5,z-22,['STATION','NEON PLAZA','RAINFOREST RD','MAIN ST','ICE TOWN','EXIT'][j],1.3)
             else:
                 display('clock',x,y+9,z+4,0,1.1)
                 disc(x+16,z-8,y+19,3.5,lan,h=3)
@@ -359,7 +375,7 @@ def districts():
             for a in [-3,3]:
                 place(x+a,6,z,lan);display('bench',x+a,0,z,90)
     display('clock',189,9,-242,0,1.7)
-    text(225,8,-208,'中央警局',2.25,0)
+    text(225,8,-208,'POLICE',2.25,0)
     for s in [-1,1]:
         for u in (0,1,2,3):
             display('ticket',s*(1.5+2.7*u if u<2 else (14 if u==2 else 32)),0,374)
@@ -392,6 +408,7 @@ def districts():
     ship(332,-4,95)
     box(306,-2,34,310,-1,93,plank)
     box(307,-2,92,318,-1,98,plank)
+    box(314,0,93,317,4,97,air)
     for j in range(4):
         box(314+j,j//2,93,314+j,j//2,97,'spruce_slab'if j%2==0 else plank)
     box(318,2,93,321,2,97,air)
@@ -399,13 +416,13 @@ def districts():
         for j in range(54,92,6):
             place(i,-1,j,lan)
             display('beacon',i+(-1 if i==307 else 1),0,j)
-    text(308,2,53,'帆船登船栈道',1.8)
+    text(308,2,53,'SHIP ACCESS',1.8)
     for a,b in [(321,94),(344,97),(316,96)]:display('buoy',a,3.1,b)
     prepare(273,65,13,10,'sand')
     for x in (266,273,280):
         disc(x,65,0,3.5,'sandstone');disc(x,65,0,2.5,water)
         place(x,1,65,lan);display('buoy',x,2.4,65)
-    text(273,2,74,'戏水滩',1.8)
+    text(273,2,74,'SPLASH COVE',1.8)
     # Connected hedge maze. DFS generates passages two blocks wide.
     x,z=60,-57
     prepare(x+15,z+15,16,16,cream)
@@ -423,7 +440,7 @@ def districts():
                 walk(i+u,j+v)
     walk(0,9)
     box(x+1,0,z+30,x+2,1,z+30,air);box(x+30,0,z+1,x+30,1,z+2,air)
-    text(x+2,2.6,z+31,'迷宫  ·  东北角出口',1.7)
+    text(x+2,2.6,z+31,'GARDEN MAZE',1.7)
     display('rose',x+31,3,z+1,90)
     for a,b in [(41,184),(-60,96),(-216,97),(-149,-191),(-178,-170),(71,-200)]:
         # Recessed lights are visible from a low camera as well.
@@ -445,7 +462,7 @@ def districts():
     text(-3,1.5,83,'紫晶台  ·  城堡光影秀',1.45)
 
     path((181,323),(198,323),2,plank)
-    path((-63,-93),(-63,-115),2,plank)
+    path((-63,-95),(-63,-115),2,plank)
     path((308,35),(308,15),3,plank)
     # Cut the full swept envelope through roof ribs and any adjacent support.
     for k in ['mine','tron']:
