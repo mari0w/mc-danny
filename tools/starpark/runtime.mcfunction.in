@@ -1,0 +1,260 @@
+# file active
+tag @a[tag=sbseated] remove sbseated
+execute as @e[tag=sbpark,distance=..58] on passengers run tag @s add sbseated
+execute positioned {{maze_entry}} as @a[gamemode=!spectator,distance=..1.95,tag=!sbmaze] at @s run function starpark:maze/start
+execute positioned {{star_0}} as @a[gamemode=!spectator,distance=..1.96,tag=sbmaze,tag=!sbfound0] at @s run function starpark:maze/star0
+execute positioned {{star_1}} as @a[gamemode=!spectator,distance=..1.96,tag=sbmaze,tag=!sbfound1] at @s run function starpark:maze/star1
+execute positioned {{star_2}} as @a[gamemode=!spectator,distance=..1.96,tag=sbmaze,tag=!sbfound2] at @s run function starpark:maze/star2
+execute positioned {{maze_exit}} as @a[gamemode=!spectator,distance=..2.3,tag=sbmaze,scores={sbplay=3..}] at @s run function starpark:maze/finish
+execute if score #w sbplay matches 0.. run function starpark:w/advance
+execute if score #w sbplay matches ..-1 run function starpark:w/wait
+execute as @a[tag=sbwr1,distance=..60] run effect give @s minecraft:slow_falling 5 0 true
+execute as @a[tag=sbwr1,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbwr1
+execute as @a[tag=sbwr0,distance=..60] run effect give @s minecraft:slow_falling 5 0 true
+execute as @a[tag=sbwr0,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbwr0
+execute as @a[tag=sbwr2,distance=..60] run effect give @s minecraft:slow_falling 5 0 true
+execute as @a[tag=sbwr2,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbwr2
+execute if score #h sbplay matches 0.. run function starpark:h/advance
+execute if score #h sbplay matches ..-1 run function starpark:h/wait
+execute as @a[tag=sbhr0,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbhr0
+execute as @a[tag=sbhr1,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbhr1
+execute as @a[tag=sbhr2,distance=..80] unless entity @s[tag=sbseated] run tag @s remove sbhr2
+execute if score #sbkid0 sbplay matches 0.. run function starpark:sbkid0/advance
+execute positioned {{kid_0_pad}} as @a[distance=..0.78,sort=nearest,tag=!sbgoing,gamemode=!spectator,limit=1] at @s unless score #sbkid0 sbplay matches 0.. if block ~ ~-1 ~ gold_block run function starpark:sbkid0/start
+tag @a[tag=sbkid0r,tag=!sbseated] remove sbkid0r
+execute if score #sbkid1 sbplay matches 0.. run function starpark:sbkid1/advance
+execute positioned {{kid_1_pad}} as @a[distance=..0.78,sort=nearest,tag=!sbgoing,gamemode=!spectator,limit=1] at @s unless score #sbkid1 sbplay matches 0.. if block ~ ~-1 ~ gold_block run function starpark:sbkid1/start
+tag @a[tag=sbkid1r,tag=!sbseated] remove sbkid1r
+execute if score #sbkid2 sbplay matches 0.. run function starpark:sbkid2/advance
+execute positioned {{kid_2_pad}} as @a[distance=..0.78,sort=nearest,tag=!sbgoing,gamemode=!spectator,limit=1] at @s unless score #sbkid2 sbplay matches 0.. if block ~ ~-1 ~ gold_block run function starpark:sbkid2/start
+tag @a[tag=sbkid2r,tag=!sbseated] remove sbkid2r
+execute if score #sbkid3 sbplay matches 0.. run function starpark:sbkid3/advance
+execute positioned {{kid_3_pad}} as @a[distance=..0.78,sort=nearest,tag=!sbgoing,gamemode=!spectator,limit=1] at @s unless score #sbkid3 sbplay matches 0.. if block ~ ~-1 ~ gold_block run function starpark:sbkid3/start
+tag @a[tag=sbkid3r,tag=!sbseated] remove sbkid3r
+execute as @e[tag=sbcar0,distance=..35,limit=1] at @s run tp @e[tag=sbcar0body,distance=..32] ~ ~ ~ ~ 0
+execute as @e[tag=sbcar1,distance=..35,limit=1] at @s run tp @e[tag=sbcar1body,distance=..32] ~ ~ ~ ~ 0
+execute as @e[tag=sbcar2,distance=..35,limit=1] at @s run tp @e[tag=sbcar2body,distance=..32] ~ ~ ~ ~ 0
+execute as @e[tag=sbcar3,distance=..35,limit=1] at @s run tp @e[tag=sbcar3body,distance=..32] ~ ~ ~ ~ 0
+tag @a[tag=sbgoing,tag=!sbkid0r,tag=!sbkid1r,tag=!sbkid2r,tag=!sbkid3r,tag=!sbwr0,tag=!sbwr1,tag=!sbwr2,tag=!sbhr0,tag=!sbhr1,tag=!sbhr2] remove sbgoing
+
+# file h/advance
+scoreboard players add #h sbplay 1
+execute if score #h sbplay matches 160 run scoreboard players set #h sbplay 0
+execute store result storage starpark:motion i int 1 run scoreboard players get #h sbplay
+function starpark:h/step with storage starpark:motion
+execute if score #h sbplay matches 0 run function starpark:h/end
+
+# file h/end
+execute as @a[tag=sbhr0,distance=..42] at @s run tp @s {{h_end0}}
+tag @a[tag=sbhr0] remove sbhr0
+execute as @a[tag=sbhr1,distance=..42] at @s run tp @s {{h_end1}}
+tag @a[tag=sbhr1] remove sbhr1
+execute as @a[tag=sbhr2,distance=..42] at @s run tp @s {{h_end2}}
+tag @a[tag=sbhr2] remove sbhr2
+scoreboard players set #h sbplay -1
+
+# file h/start
+execute positioned {{horse_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbhr0
+tag @a[tag=sbhr0,distance=..30] add sbgoing
+tag @a[tag=sbhr0,distance=..30] add sbseated
+execute as @a[tag=sbhr0,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbhr0,distance=..30,limit=1] run ride @s mount @e[tag=sbh0,limit=1,distance=..32]
+execute positioned {{horse_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbhr1
+tag @a[tag=sbhr1,distance=..30] add sbgoing
+tag @a[tag=sbhr1,distance=..30] add sbseated
+execute as @a[tag=sbhr1,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbhr1,distance=..30,limit=1] run ride @s mount @e[tag=sbh1,limit=1,distance=..32]
+execute positioned {{horse_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbhr2
+tag @a[tag=sbhr2,distance=..30] add sbgoing
+tag @a[tag=sbhr2,distance=..30] add sbseated
+execute as @a[tag=sbhr2,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbhr2,distance=..30,limit=1] run ride @s mount @e[tag=sbh5,limit=1,distance=..32]
+scoreboard players set #h sbplay 0
+
+# file h/step
+$function starpark:h/p$(i)
+
+# file h/wait
+execute if score #h sbplay matches -1 positioned {{horse_pad}} as @a[tag=!sbgoing,gamemode=!spectator,distance=..1.7] at @s if block ~ ~-1 ~ gold_block run scoreboard players set #h sbplay -32
+execute if score #h sbplay matches ..-3 run scoreboard players add #h sbplay 1
+execute if score #h sbplay matches -2 run function starpark:h/start
+
+# file load
+execute if data storage starpark:state installed run schedule function starpark:tick 2t replace
+
+# file maze/finish
+title @s actionbar {"text":"三星通关！","color":"yellow","bold":true}
+playsound minecraft:ui.toast.challenge_complete player @s ~ ~ ~ 0.35 1.2
+tag @s remove sbmaze
+
+# file maze/star0
+tag @s add sbfound0
+scoreboard players add @s sbplay 1
+playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.8 1.4
+title @s actionbar [{"text":"★  已收集 ","color":"gold"},{"score":{"name":"@s","objective":"sbplay"}},{"text":" / 3"}]
+
+# file maze/star1
+tag @s add sbfound1
+scoreboard players add @s sbplay 1
+playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.8 1.4
+title @s actionbar [{"text":"★  已收集 ","color":"gold"},{"score":{"name":"@s","objective":"sbplay"}},{"text":" / 3"}]
+
+# file maze/star2
+tag @s add sbfound2
+scoreboard players add @s sbplay 1
+playsound minecraft:entity.experience_orb.pickup player @s ~ ~ ~ 0.8 1.4
+title @s actionbar [{"text":"★  已收集 ","color":"gold"},{"score":{"name":"@s","objective":"sbplay"}},{"text":" / 3"}]
+
+# file maze/start
+scoreboard players set @s sbplay 0
+tag @s add sbmaze
+tag @s remove sbfound0
+tag @s remove sbfound1
+tag @s remove sbfound2
+title @s actionbar {"text":"寻找三颗星，前往北侧出口！","color":"gold"}
+
+# file sbkid0/advance
+scoreboard players add #sbkid0 sbplay 1
+execute store result storage starpark:motion i int 1 run scoreboard players get #sbkid0 sbplay
+function starpark:sbkid0/step with storage starpark:motion
+execute if score #sbkid0 sbplay matches 17 run function starpark:sbkid0/end
+
+# file sbkid0/end
+execute as @e[tag=sbkid0,distance=..50] on passengers run tp @s {{kid_0_end}}
+kill @e[tag=sbkid0,distance=..50]
+tag @a[tag=sbkid0r] remove sbkid0r
+scoreboard players set #sbkid0 sbplay -1
+
+# file sbkid0/start
+summon pig {{kid_0_start}} {Tags:["sbpark","sbkid0"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+tag @s add sbkid0r
+tag @s add sbseated
+tag @s add sbgoing
+tp @s ~ ~ ~ 0 10
+ride @s mount @e[tag=sbkid0,distance=..5,limit=1]
+scoreboard players set #sbkid0 sbplay 0
+
+# file sbkid0/step
+$function starpark:sbkid0/p$(i)
+
+# file sbkid1/advance
+scoreboard players add #sbkid1 sbplay 1
+execute store result storage starpark:motion i int 1 run scoreboard players get #sbkid1 sbplay
+function starpark:sbkid1/step with storage starpark:motion
+execute if score #sbkid1 sbplay matches 17 run function starpark:sbkid1/end
+
+# file sbkid1/end
+execute as @e[tag=sbkid1,distance=..50] on passengers run tp @s {{kid_1_end}}
+kill @e[tag=sbkid1,distance=..50]
+tag @a[tag=sbkid1r] remove sbkid1r
+scoreboard players set #sbkid1 sbplay -1
+
+# file sbkid1/start
+summon pig {{kid_1_start}} {Tags:["sbpark","sbkid1"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+tag @s add sbkid1r
+tag @s add sbseated
+tag @s add sbgoing
+tp @s ~ ~ ~ 0 10
+ride @s mount @e[tag=sbkid1,distance=..5,limit=1]
+scoreboard players set #sbkid1 sbplay 0
+
+# file sbkid1/step
+$function starpark:sbkid1/p$(i)
+
+# file sbkid2/advance
+scoreboard players add #sbkid2 sbplay 1
+execute store result storage starpark:motion i int 1 run scoreboard players get #sbkid2 sbplay
+function starpark:sbkid2/step with storage starpark:motion
+execute if score #sbkid2 sbplay matches 90 run function starpark:sbkid2/end
+
+# file sbkid2/end
+execute as @e[tag=sbkid2,distance=..50] on passengers run tp @s {{kid_2_end}}
+kill @e[tag=sbkid2,distance=..50]
+tag @a[tag=sbkid2r] remove sbkid2r
+scoreboard players set #sbkid2 sbplay -1
+
+# file sbkid2/start
+summon pig {{kid_2_start}} {Tags:["sbpark","sbkid2"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+tag @s add sbkid2r
+tag @s add sbseated
+tag @s add sbgoing
+tp @s ~ ~ ~ 0 10
+ride @s mount @e[tag=sbkid2,distance=..5,limit=1]
+scoreboard players set #sbkid2 sbplay 0
+
+# file sbkid2/step
+$function starpark:sbkid2/p$(i)
+
+# file sbkid3/advance
+scoreboard players add #sbkid3 sbplay 1
+execute store result storage starpark:motion i int 1 run scoreboard players get #sbkid3 sbplay
+function starpark:sbkid3/step with storage starpark:motion
+execute if score #sbkid3 sbplay matches 90 run function starpark:sbkid3/end
+
+# file sbkid3/end
+execute as @e[tag=sbkid3,distance=..50] on passengers run tp @s {{kid_3_end}}
+kill @e[tag=sbkid3,distance=..50]
+tag @a[tag=sbkid3r] remove sbkid3r
+scoreboard players set #sbkid3 sbplay -1
+
+# file sbkid3/start
+summon pig {{kid_3_start}} {Tags:["sbpark","sbkid3"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+tag @s add sbkid3r
+tag @s add sbseated
+tag @s add sbgoing
+tp @s ~ ~ ~ 0 10
+ride @s mount @e[tag=sbkid3,distance=..5,limit=1]
+scoreboard players set #sbkid3 sbplay 0
+
+# file sbkid3/step
+$function starpark:sbkid3/p$(i)
+
+# file tick
+schedule function starpark:tick 2t replace
+execute in minecraft:overworld positioned {{center}} if entity @a[distance=..96] run function starpark:active
+
+# file w/advance
+scoreboard players add #w sbplay 1
+execute if score #w sbplay matches 260 run scoreboard players set #w sbplay 0
+execute store result storage starpark:motion i int 1 run scoreboard players get #w sbplay
+function starpark:w/step with storage starpark:motion
+execute if score #w sbplay matches 0 run function starpark:w/end
+
+# file w/end
+execute as @a[tag=sbwr0,distance=..42] at @s run tp @s {{w_end0}}
+tag @a[tag=sbwr0] remove sbwr0
+execute as @a[tag=sbwr1,distance=..42] at @s run tp @s {{w_end1}}
+tag @a[tag=sbwr1] remove sbwr1
+execute as @a[tag=sbwr2,distance=..42] at @s run tp @s {{w_end2}}
+tag @a[tag=sbwr2] remove sbwr2
+kill @e[tag=sbchair,distance=..62]
+scoreboard players set #w sbplay -1
+
+# file w/start
+summon pig {{seat_0}} {Tags:["sbpark","sbchair","sbseat0"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+summon pig {{seat_1}} {Tags:["sbpark","sbchair","sbseat1"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+summon pig {{seat_2}} {Tags:["sbpark","sbchair","sbseat2"],NoAI:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,PersistenceRequired:1b,DeathLootTable:"minecraft:empty",active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0,show_particles:0b}]}
+execute positioned {{wheel_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbwr1
+tag @a[tag=sbwr1,distance=..30] add sbgoing
+tag @a[tag=sbwr1,distance=..30] add sbseated
+execute as @a[tag=sbwr1,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbwr1,distance=..30,limit=1] run ride @s mount @e[tag=sbseat1,limit=1,distance=..32]
+execute positioned {{wheel_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbwr0
+tag @a[tag=sbwr0,distance=..30] add sbgoing
+tag @a[tag=sbwr0,distance=..30] add sbseated
+execute as @a[tag=sbwr0,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbwr0,distance=..30,limit=1] run ride @s mount @e[tag=sbseat0,limit=1,distance=..32]
+execute positioned {{wheel_pad}} as @a[tag=!sbgoing,distance=..1.7,gamemode=!spectator,sort=nearest,limit=1] if block ~ ~-1 ~ gold_block run tag @s add sbwr2
+tag @a[tag=sbwr2,distance=..30] add sbgoing
+tag @a[tag=sbwr2,distance=..30] add sbseated
+execute as @a[tag=sbwr2,distance=..30,limit=1] at @s run tp @s ~ ~ ~ 0 14
+execute as @a[tag=sbwr2,distance=..30,limit=1] run ride @s mount @e[tag=sbseat2,limit=1,distance=..32]
+scoreboard players set #w sbplay 0
+
+# file w/step
+$function starpark:w/p$(i)
+
+# file w/wait
+execute if score #w sbplay matches -1 positioned {{wheel_pad}} as @a[tag=!sbgoing,gamemode=!spectator,distance=..1.7] at @s if block ~ ~-1 ~ gold_block run scoreboard players set #w sbplay -32
+execute if score #w sbplay matches ..-3 run scoreboard players add #w sbplay 1
+execute if score #w sbplay matches -2 run function starpark:w/start
