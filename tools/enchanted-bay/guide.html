@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小布湾 · 东部乐园游园图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f5ed;color:#163e3c;font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+header,main,footer{max-width:1420px;margin:auto;padding:0 4vw}header{padding-top:24px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(24px,2.6vw,36px);letter-spacing:.04em;margin:0}small,footer{color:#4c6c62}main{display:grid;gap:24px;grid-template-columns:minmax(0,1fr) 326px}
+#canvas{position:relative;align-self:start;background:#508b69;overflow:hidden;border-radius:17px;box-shadow:0 6px 22px #0629230f}
+svg{width:100%;aspect-ratio:1.18;display:block}svg g{cursor:pointer}svg text{font-weight:bold;fill:white;text-anchor:middle;pointer-events:none}
+#north,.zoom{position:absolute;top:14px;left:14px;color:white;background:#123f39df;border-radius:9px;padding:6px 10px}
+.zoom{left:auto;right:14px;display:flex;gap:8px;padding:4px}button{font:inherit;border:0;color:inherit;background:none;cursor:pointer}
+.zoom button{font-size:16px;min-width:32px}#selected{position:absolute;left:14px;bottom:14px;background:#fffff7f5;border-radius:10px;max-width:min(450px,93%);padding:12px 16px;font-size:14px}
+#selected b{font-size:18px}code{color:#0f5955;background:#ebede1;padding:2px 6px;border-radius:4px}nav{display:flex;justify-content:space-between;margin-bottom:14px}
+nav button{border:1px solid #c1d3c9;border-radius:40px;padding:5px 13px}nav .on{color:white;background:#154c45}
+#list{overflow:auto;max-height:min(56vh,650px);padding-right:4px}.row{display:flex;gap:10px;align-items:center;width:100%;border-top:1px solid #d6dfd6;text-align:left;padding:9px 6px;border-radius:2px}
+.row i{border-radius:50%;background:#165048;color:white;width:25px;line-height:25px;text-align:center;font:600 13px/25px system-ui}.row small{margin-left:auto;font-variant-numeric:tabular-nums}
+.row.on,.row:hover{background:#dfeadf}aside p{font-size:14px;margin:14px 0;border-top:1px solid #a7bcac;padding-top:12px;line-height:2.1}
+footer{font-size:12px;margin-top:12px;padding-bottom:24px}a{color:inherit}
+@media(max-width:870px){main{grid-template-columns:1fr;gap:12px}#list{max-height:34vh}#selected{position:static;max-width:100%;border-radius:0;padding:10px 15px}svg{aspect-ratio:1.1}nav{justify-content:start;gap:8px}nav button{font-size:14px;padding:4px 10px}}
+</style>
+<header><div><small>小布湾　/　EAST BAY　·　JAVA 26.3</small><h1>东部乐园游园图</h1></div><div>入园 <code>/trigger ebPark</code>　 返程 <code>/trigger ebPark set 2</code></div></header>
+<main><section id="canvas">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6336 3880 1160 1050" preserveAspectRatio="xMidYMid slice" aria-label="游戏内生成地表的俯视图">
+<image x="6272" y="3840" width="1280" height="1152" href="data:image/png;base64,@@BASE@@"/>
+<polyline id="parade" stroke="#a53d5a" stroke-width="4" fill="none" stroke-dasharray="9 8" stroke-linecap="round"/>
+<g id="markers"></g></svg><div id="north">↑ 北</div>
+<div class="zoom"><button id="minus" aria-label="缩小">−</button><button id="home">全园</button><button id="plus" aria-label="放大">＋</button></div>
+<div id="selected" aria-live="polite"></div></section>
+<aside><nav></nav><div id="list"></div><p>坐标顺序为 X / Z，地面高度为 Y 80。<br>金砖上车，潜行下车。绿宝石砖切换场景，紫晶台启动演出。<br>查看护照 <code>/trigger ebGuide</code></p></aside></main>
+<footer>依据游戏方块生成的俯视图，每格一个像素。图中不显示物品模型和地下场景。参考点位 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via Mapcarta · ODbL 1.0</footer>
+<script>
+const poi=@@POI@@,road=@@PARADE@@,el=s=>document.querySelector(s),svg=el('svg')
+el('#parade').setAttribute('points',road.map(pair=>pair.join(',')).join(' '))
+const colors={地标:'#8d3e31',乘坐:'#144e56',集章:'#713969',演出:'#a23352',服务:'#285a2b'}
+let selected=poi[0],group='地标',zoom=1
+function draw(){
+ const items=poi.filter(p=>p[0]===group)
+ const w=1160/zoom,h=1050/zoom
+ const cx=zoom===1?6916:Math.max(6273+w/2,Math.min(7551-w/2,selected[2]))
+ const cy=zoom===1?4405:Math.max(3841+h/2,Math.min(4991-h/2,selected[3]+h*.085))
+ svg.setAttribute('viewBox',[cx-w/2,cy-h/2,w,h].join(' '))
+ el('nav').replaceChildren();el('#list').replaceChildren();el('#markers').replaceChildren()
+ for(const key of Object.keys(colors)){
+  let btn=document.createElement('button');btn.textContent=key;btn.className=key===group?'on':''
+  btn.onclick=()=>{group=key;selected=poi.find(v=>v[0]===key);zoom=1;el('#list').scrollTop=0;draw()}
+  el('nav').appendChild(btn)
+ }
+ items.forEach((p,i)=>{
+  const on=selected===p,color=colors[group],n=i+1
+  const btn=document.createElement('button')
+  btn.className='row'+(on?' on':'')
+  btn.innerHTML='<i style="background:'+color+'">'+n+'</i><span>'+p[1]+'</span><small>'+p[2]+' / '+p[3]+'</small>'
+  btn.onclick=()=>{selected=p;draw()}
+  el('#list').appendChild(btn)
+  const g=document.createElementNS(svg.namespaceURI,'g')
+  g.setAttribute('transform','translate('+p[2]+' '+p[3]+') scale('+(1/zoom)+')')
+  g.innerHTML='<title>'+p[1]+'</title>'+(on?'<circle r="26" fill="none" stroke="#ffcf59" stroke-width="6"/>':'')+'<circle r="19" fill="'+color+'" stroke="#fffaf0" stroke-width="3"/><text y="7" font-size="20">'+n+'</text>'
+  g.onclick=()=>{selected=p;draw();el('.row.on').scrollIntoView({block:'nearest'})}
+  el('#markers').appendChild(g)
+ })
+ el('#selected').innerHTML='<b>'+selected[1]+'</b>　X '+selected[2]+'　Z '+selected[3]+'<br>'+selected[4]
+}
+el('#plus').onclick=()=>{zoom=Math.min(5,zoom+1);draw()}
+el('#minus').onclick=()=>{zoom=Math.max(1,zoom-1);draw()}
+el('#home').onclick=()=>{zoom=1;draw()}
+draw()
+</script></html>
