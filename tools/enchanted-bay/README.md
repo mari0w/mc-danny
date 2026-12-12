@@ -49,3 +49,30 @@ python3 -B tools/enchanted-bay/test/run.py ../EastBay-26.3/saves/MC-Danny-EastBa
 - 仍需人工验收角色视角、灯光、模型接缝、所有房间内的实际使用、全程花车观感、跳跃防坠、真实联机及帧率。没有现场测绘资料的室内、演出、轨道和人物为原创近似设计。
 
 [施工图与设计容量](DESIGN.md) · [参考资料](REFERENCES.md) · [锚点与规划](park-plan.json)
+
+## 西迁版 · 花朝灯会
+
+[西侧施工图](westlight/DESIGN.md)使用城堡中心 4192、80、5039 的坐标。需要已西迁的 Java 26.3 乐园副本及其中的 EastBay.zip。上文的东部生成命令使用另一套坐标。以下命令只对离线副本运行，保留原存档。
+
+从 mc-danny 根目录运行。将 `base` 指向西迁版副本，`tools` 指向 [Nina 乐园工具](https://github.com/mari0w/nina-mc-mod/tree/3cc6b2ee1e4afd43069b38b420caaa4a18a6feba/tools/west-park)。用 JDK 25 和已安装 requirements.txt 依赖的 Python 环境，另备 GeneralUser-GS.sf2 音色库。
+
+```sh
+base=../WestPark-copy
+tools=../nina-mc-mod/tools/west-park
+plan=tools/enchanted-bay/westlight
+out=$(mktemp -d)
+cp /path/to/GeneralUser-GS.sf2 "$out/"
+python3 -B "$tools/score.py" "$out"
+python3 -B "$tools/park.py" "$base/datapacks/EastBay.zip" "$plan/blocks.json" "$out/Westlight.zip"
+python3 -B "$tools/resources.py" "$out/music" "$out/Westlight-Art.zip" "$base/resourcepacks/resources.zip" "$out/resources.zip"
+python3 -B "$tools/check.py" "$out/resources.zip" "$out/Westlight.zip"
+python3 -B "$plan/terrain.py" "$base" "$out/overlay"
+```
+
+`blocks.json` 和 `indoor.json` 每行记录 X、Y、Z、旧材质和目标材质。地面 2,547 格，室内 2,542 格。离线工具在新目录输出 4 个区域文件，保留其余区块记录。遇到旧材质不符或方块实体会停止，已经修复的位置跳过。输出只适用于生成它的同一份副本。
+
+在专用测试副本中把 Westlight.zip 放进 datapacks，把合并后的 resources.zip 放进 resourcepacks。运行以下命令时，验证器会在临时目录回放地形、启用两个数据包并检查模型。它使用两名模拟玩家测试签名收集、分区音乐、游乐设施、巡游和步行路线。原有东部验收入口不加 `--westlight`。
+
+```sh
+python3 -B tools/enchanted-bay/test/run.py "$base" /path/to/minecraft-server.jar --mods /path/to/mods --westlight
+```
