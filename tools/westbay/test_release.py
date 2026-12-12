@@ -10,6 +10,9 @@ from release import compare
 from terrain import load_site
 
 ROOT = Path(__file__).resolve().parents[2]
+RUNTIME_NAMES = ("Westbay", "Windmill", "Starpark")
+HAS_WORLD = any((ROOT / "datapacks" / f"{pack}-Data.zip").is_file() for pack in RUNTIME_NAMES)
+WORLD_ONLY = unittest.skipUnless(HAS_WORLD, "Requires an installed waterfront save")
 
 
 def archive(files):
@@ -35,6 +38,16 @@ class WaterfrontTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 compare(a, archive(bad))
 
+    def test_ambiguous_entrance(self):
+        gate = 'summon item_display 83.5 67.89 102 {"id":"westbay:entry"}'
+        for commands in ("", gate + "\n" + gate):
+            install = archive({"data/westbay/function/build.mcfunction": commands})
+            bundle = archive({"Westbay-Data.zip": install.getvalue(),
+                              "source/terrain.json.gz": gzip.compress(b"{}")})
+            with self.assertRaises(ValueError):
+                load_site(bundle)
+
+    @WORLD_ONLY
     def test_existing_world_runtime(self):
         for pack, ns in (("Westbay", "westbay"), ("Windmill", "windvale"), ("Starpark", "starpark")):
             with self.subTest(ns=ns), ZipFile(ROOT / "datapacks" / (pack + "-Data.zip")) as data:
@@ -56,6 +69,7 @@ class WaterfrontTest(unittest.TestCase):
                         frame = data.read(prefix + "s/p" + str(i) + ".mcfunction").decode()
                         self.assertEqual(frame.count("tp @e["), 4)
 
+    @WORLD_ONLY
     def test_embedded_models(self):
         with ZipFile(ROOT / "resourcepacks/resources.zip") as assets:
             self.assertIsNone(assets.testzip())
