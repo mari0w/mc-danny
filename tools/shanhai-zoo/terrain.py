@@ -1,4 +1,4 @@
-"""Read only the two region files of the public pre-zoo save."""
+"""Read only the two region files of the pre-zoo save, including the carousel relocation."""
 
 from pathlib import Path
 import sys, subprocess, zlib, functools
@@ -7,7 +7,7 @@ repo = Path(__file__).resolve().parents[2]
 sys.path.insert(1, str(repo / "tools/golden-terraces"))
 import nbt
 
-base = "b23afe6858276b174607daf531e1e2a935f3ff81"
+base = "863fd27544e4abf6a7bdad706766f76997d336eb"
 X, Z = 5200, 4496
 
 

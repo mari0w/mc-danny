@@ -85,13 +85,44 @@ def entities(data):
 path = region.replace("/region/", "/entities/")
 original = entities(prev(path))
 after = entities((repo / path).read_bytes())
-# A pig standing in the old footprint of a planter now stands immediately west of it.
+with_zoo = (repo / "datapacks/Shanhai-Data.zip").is_file()
+# The zoo shares this region. Check the three elevation changes separately
+# from the pig that moved out of the planter at the carousel.
+grading = {
+    "minecraft:chicken": (3, "light_gray_stained_glass"),
+    "minecraft:item": (3, "light_gray_stained_glass"),
+    "minecraft:sheep": (-2, "smooth_sandstone"),
+} if with_zoo else {}
+moved_pigs = 0
 for key, ent in original.items():
-    if ent != after[key]:
-        assert ent["id"][1] == "minecraft:pig" and list(map(int, ent["Pos"][1][1])) == [5214, 71, 4712]
-        assert after[key]["Pos"][1][1] == [5208.5, 71.0, 4706.5]
-        assert {**ent, "Pos": after[key]["Pos"]} == after[key]
-added = [e for k, e in after.items() if k not in original]
+    if ent == after[key]:
+        continue
+    assert {**ent, "Pos": after[key]["Pos"]} == after[key]
+    old_pos = ent["Pos"][1][1]
+    new_pos = after[key]["Pos"][1][1]
+    if ent["id"][1] == "minecraft:pig":
+        assert list(map(int, old_pos)) == [5214, 71, 4712]
+        assert new_pos == [5208.5, 71.0, 4706.5]
+        moved_pigs += 1
+    else:
+        dy, floor = grading.pop(ent["id"][1])
+        assert new_pos == [old_pos[0], old_pos[1] + dy, old_pos[2]]
+        x, y, z = map(int, new_pos)
+        assert st.block(x, y - 1, z) == floor
+        assert all(st.block(x, y + i, z) == "air" for i in (0, 1))
+assert not grading and moved_pigs == 1
+added, zoo = [], []
+for key, ent in after.items():
+    if key in original:
+        continue
+    tags = ent.get("Tags", (9, (8, [])))[1][1]
+    if "shanhai" in tags:
+        assert "starry_baby" not in tags
+        assert ent["id"][1] in ("minecraft:item_display", "minecraft:text_display")
+        zoo.append(ent)
+    else:
+        added.append(ent)
+assert len(zoo) == (78 if with_zoo else 0)
 assert len(added) == 4 and all("starry_baby" in e["Tags"][1][1] for e in added)
 assert sorted(e["Rotation"][1][1][0] % 360 for e in added) == [90, 180, 212, 270]
 assert all(abs(e["Pos"][1][1][2] - Z) <= 12 for e in added)
