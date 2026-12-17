@@ -1,3 +1,5 @@
+# Only activate when the existing school has the modern running track.
+execute unless data storage danny_xiaobuwan_school:modern {track_done:1b} run return 0
 # The school already provides the track. No building or permanent entities are created.
 scoreboard objectives add bw_race_ctl dummy
 scoreboard objectives add bw_race trigger
