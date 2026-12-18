@@ -171,6 +171,28 @@ class RaceChecks(unittest.TestCase):
         for verb in ("setblock ", "fill ", "summon ", "forceload ", "place template "):
             self.assertFalse(any(verb in p.read_text() for p in FUNCTIONS.glob("*.mcfunction")))
 
+    def test_prize_contents_and_capacity(self):
+        win = text("win")
+        self.assertIn('minecraft:item_model="nina_mc_mod:snack_gift_bag"', win)
+        items = re.findall(r'\{id:"([^"]+)",count:(\d+)\}', win)
+        expected = {
+            "nina_mc_mod:potato_chips": 4,
+            "nina_mc_mod:orange_juice": 2,
+            "nina_mc_mod:strawberry_drink": 2,
+            "minecraft:cookie": 8,
+            "minecraft:apple": 4,
+            "minecraft:melon_slice": 4,
+            "nina_mc_mod:food_truck_ice_cream": 2,
+            "nina_mc_mod:food_truck_burger": 2,
+        }
+        self.assertEqual(len(items), len(expected))
+        self.assertEqual({key: int(count) for key, count in items}, expected)
+        weight = sum(int(count) * (4 if key in {
+            "nina_mc_mod:orange_juice", "nina_mc_mod:strawberry_drink"
+        } else 1) for key, count in items)
+        self.assertEqual(weight, 40)
+        self.assertLessEqual(weight, 64)
+
     def test_function_tags_and_references(self):
         for kind in ("load","tick"):
             tag=json.loads((DATA / "minecraft/tags/function" / (kind+".json")).read_text())
